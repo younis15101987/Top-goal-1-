@@ -1,0 +1,277 @@
+<title>English Grade 4 Lessons</title>
+<meta name="claude:search" content="Interactive English explanation platform for Grade 4 primary students. Each lesson explains vocabulary and grammar in Arabic with spoken examples, then a short quiz with stars. Covers family, chores, past simple, gerunds, adverbs of manner and conjunctions. Similar to Wayground, IXL or Nagwa lessons.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Tajawal:wght@400;500;700;800&display=swap">
+<style>
+/* Layout: sticky header with star count, unit sections of lesson tiles, then a lesson page (explain cards, then quiz). */
+:root{
+  --bg:#EAF4F6; --surface:#FFFFFF; --ink:#12303A; --muted:#5B7680; --line:#D3E3E8;
+  --accent:#0E7C86; --accent-ink:#FFFFFF; --star:#F2A900; --good:#1B8F52; --bad:#CF3F38;
+  --good-bg:#DDF3E6; --bad-bg:#FBE3E1;
+  --u1:#E4572E; --u2:#2E86AB; --u3:#7B4FBF; --u4:#1B8F52;
+  --f-en:"Fredoka","Tajawal",system-ui,sans-serif; --f-ar:"Tajawal","Fredoka",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0D1C21; --surface:#15292F; --ink:#E5F1F3; --muted:#92AEB6; --line:#27434B;
+  --accent:#4CC9D3; --accent-ink:#06242A; --star:#FFC62E; --good:#5FD596; --bad:#FF8A82;
+  --good-bg:#17382A; --bad-bg:#3E1E1D; --u1:#FF8A66; --u2:#6CB9DB; --u3:#B596EC; --u4:#5FD596; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0D1C21; --surface:#15292F; --ink:#E5F1F3; --muted:#92AEB6; --line:#27434B;
+  --accent:#4CC9D3; --accent-ink:#06242A; --star:#FFC62E; --good:#5FD596; --bad:#FF8A82;
+  --good-bg:#17382A; --bad-bg:#3E1E1D; --u1:#FF8A66; --u2:#6CB9DB; --u3:#B596EC; --u4:#5FD596; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-ar);font-size:17px;line-height:1.6;
+  padding-block:0 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:10}
+.wrap{max-width:860px;margin:0 auto}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--surface);margin:0 calc(-1*max(16px,env(safe-area-inset-left,0px)));
+  padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line)}
+header .in{max-width:860px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:1.15rem}
+.brand small{display:block;font-weight:500;color:var(--muted);font-size:.8rem}
+.tot{font-family:var(--f-en);font-weight:600;background:var(--bg);border-radius:99px;padding:4px 14px;color:var(--star);font-size:1.1rem;white-space:nowrap}
+.tot span{color:var(--ink)}
+h1,h2,h3{line-height:1.3;text-wrap:balance;margin:0}
+.hero{padding:24px 0 8px}
+.hero h1{font-size:1.7rem;font-weight:800}
+.hero p{color:var(--muted);margin:6px 0 16px}
+button{font:inherit;cursor:pointer;border:0;color:inherit}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn{background:var(--accent);color:var(--accent-ink);font-weight:700;border-radius:12px;padding:12px 22px;font-size:1.05rem}
+.btn.alt{background:var(--surface);color:var(--ink);border:2px solid var(--line)}
+.btn:disabled{opacity:.5;cursor:default}
+.unit{margin-top:26px}
+.unit h2{font-size:1.15rem;display:flex;align-items:center;gap:10px}
+.unit h2 i{font-style:normal;font-family:var(--f-en);background:var(--uc);color:#fff;border-radius:8px;padding:1px 10px;font-size:.9rem}
+.unit h2 b{font-family:var(--f-en);font-weight:600;direction:ltr}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:10px}
+.tile{background:var(--surface);border-radius:14px;padding:14px;text-align:start;border:2px solid var(--line);border-inline-start:8px solid var(--uc);display:flex;flex-direction:column;gap:4px;min-width:0}
+.tile:hover{border-color:var(--uc)}
+.tile .ic{font-size:1.8rem;line-height:1}
+.tile .tt{font-family:var(--f-en);font-weight:600;font-size:1.05rem;direction:ltr;text-align:left}
+.tile .ar{color:var(--muted);font-size:.9rem}
+.tile .st{font-family:var(--f-en);color:var(--star);letter-spacing:2px;direction:ltr;text-align:left}
+.back{background:none;color:var(--accent);font-weight:700;padding:14px 0 0}
+.lh{display:flex;align-items:center;gap:12px;margin:10px 0 4px}
+.lh .ic{font-size:2.4rem}
+.lh h1{font-family:var(--f-en);font-size:1.6rem;direction:ltr}
+.lh small{color:var(--muted);display:block}
+.intro{background:var(--surface);border-radius:14px;padding:14px 16px;margin:12px 0;border:1px solid var(--line)}
+.sec{margin-top:22px}
+.sec>h3{font-size:1.1rem;margin-bottom:10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.card{background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:12px 8px;display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;min-width:0}
+.card:hover{border-color:var(--accent)}
+.card .em{font-size:2.3rem;line-height:1.1}
+.card .en{font-family:var(--f-en);font-weight:600;font-size:1.05rem;direction:ltr;overflow-wrap:anywhere}
+.card .ar{color:var(--muted);font-size:.9rem}
+.card .sp{font-size:.8rem;color:var(--accent)}
+.rule{background:var(--surface);border-radius:14px;border:1px solid var(--line);padding:14px 16px;margin-bottom:12px;border-inline-start:8px solid var(--uc)}
+.rule h4{margin:0 0 4px;font-size:1.05rem}
+.rule p{margin:0 0 8px}
+.ex{display:flex;flex-direction:column;gap:6px}
+.exl{display:flex;align-items:center;gap:10px;background:var(--bg);border-radius:10px;padding:8px 12px;font-family:var(--f-en);font-size:1.1rem;direction:ltr;text-align:left;width:100%}
+.exl .sp{margin-inline-start:auto}
+.en,b.en{font-family:var(--f-en);direction:ltr;unicode-bidi:isolate}
+.qwrap{background:var(--surface);border-radius:16px;border:1px solid var(--line);padding:18px;margin-top:16px}
+.bar{height:10px;background:var(--bg);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);transition:width .3s}
+.qn{color:var(--muted);font-size:.9rem;margin:8px 0}
+.q{font-family:var(--f-en);font-size:1.35rem;font-weight:500;direction:ltr;text-align:left;margin:8px 0 14px;display:flex;gap:10px;align-items:flex-start}
+.opts{display:grid;gap:10px}
+.opt{font-family:var(--f-en);font-size:1.15rem;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:12px 16px;text-align:left;direction:ltr}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt.ok{background:var(--good-bg);border-color:var(--good);color:var(--ink)}
+.opt.no{background:var(--bad-bg);border-color:var(--bad);color:var(--ink)}
+.fb{margin-top:12px;font-weight:700;min-height:1.6em}
+.fb.ok{color:var(--good)}.fb.no{color:var(--bad)}
+.res{text-align:center;padding:10px 0}
+.res .big{font-family:var(--f-en);font-size:2.8rem;color:var(--star);letter-spacing:6px;direction:ltr}
+.res h2{margin:6px 0}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+.cta{margin-top:24px;text-align:center}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+<body>
+<header><div class="in">
+  <div class="brand">English – الصف الرابع الابتدائي<small>شرح تفاعلي للوحدات 1 – 4</small></div>
+  <div class="tot" id="tot"></div>
+</div></header>
+<div class="wrap" id="app"></div>
+<script>
+var UNITS=[
+ {n:1,en:"Family Events",c:"var(--u1)"},
+ {n:2,en:"Chores",c:"var(--u2)"},
+ {n:3,en:"Stories",c:"var(--u3)"},
+ {n:4,en:"After-School Fun",c:"var(--u4)"}
+];
+var LESSONS=[
+{id:"u1a",u:1,ic:"👨‍👩‍👧",t:"Family & Adjectives",ar:"العائلة والصفات",
+ intro:"تعلّم أفراد العائلة وصفات الناس. اضغط على أي بطاقة لتسمع النطق.",
+ cards:[["grandmother","الجدة","👵"],["grandfather","الجد","👴"],["uncle","العم / الخال","👨"],["aunt","العمة / الخالة","👩"],["cousin","ابن / بنت العم","🧒"],["strong","قوي","💪"],["lazy","كسول","😴"],["kind","لطيف","🤗"],["shy","خجول","🙈"]],
+ rules:[{h:"نصف الشخص بـ is / are",p:"نضع الصفة بعد <b class=en>is</b> مع شخص واحد، وبعد <b class=en>are</b> مع أكثر من شخص.",ex:["My uncle is strong.","My cousin is shy.","They are kind."]}],
+ quiz:[["My grandfather lifts heavy boxes. He is ___ .",["strong","lazy","shy"],0],["She stays in bed all day. She is ___ .",["kind","lazy","strong"],1],["He does not talk to new people. He is ___ .",["shy","strong","funny"],0],["My aunt helps everyone. She is ___ .",["lazy","kind","shy"],1],["Your mother's brother is your ___ .",["uncle","cousin","aunt"],0],["My uncle's daughter is my ___ .",["aunt","cousin","sister"],1]]},
+{id:"u1b",u:1,ic:"🎒",t:"Possessive Pronouns",ar:"ضمائر الملكية",
+ intro:"ضمير الملكية يغني عن تكرار الاسم. بدل أن نقول This is my book نقول It is mine.",
+ cards:[["mine","ملكي","🙋"],["yours","ملكك","👉"],["his","ملكه","👦"],["hers","ملكها","👧"],["ours","ملكنا","👨‍👩‍👧"],["theirs","ملكهم","👥"]],
+ rules:[{h:"بعد الضمير الملكي لا نكتب اسمًا",p:"نقول <b class=en>my book</b> (مع اسم) لكن <b class=en>the book is mine</b> (بدون اسم).",ex:["This pen is mine.","That bag is hers.","The house is ours."]}],
+ quiz:[["This is my pen. It is ___ .",["mine","yours","his"],0],["That is Sara's bag. It is ___ .",["his","hers","theirs"],1],["The ball belongs to Ali. It is ___ .",["hers","his","ours"],1],["We own this house. It is ___ .",["ours","theirs","mine"],0],["Is this your pencil? Yes, it is ___ .",["yours","mine","hers"],1],["The books belong to Omar and Sami. They are ___ .",["ours","theirs","his"],1]]},
+{id:"u1c",u:1,ic:"📅",t:"How often?",ar:"ظروف التكرار",
+ intro:"كلمات التكرار تخبرنا كم مرة نفعل شيئًا. انظر إلى النسبة بجانب كل كلمة.",
+ cards:[["always","دائمًا 100%","🟢"],["usually","عادةً 80%","🔵"],["often","غالبًا 60%","🟡"],["sometimes","أحيانًا 40%","🟠"],["never","أبدًا 0%","🔴"]],
+ rules:[{h:"مكان الكلمة في الجملة",p:"نضعها <b>قبل</b> الفعل الرئيسي، و<b>بعد</b> is / am / are.",ex:["I always eat breakfast.","He is never late.","We sometimes visit my aunt."]},{h:"السؤال",p:"نسأل عن عدد المرات بـ <b class=en>How often</b>.",ex:["How often do you play games?","I play games on Fridays."]}],
+ quiz:[["I ___ brush my teeth every morning. (100%)",["never","always","sometimes"],1],["He ___ plays video games. Only once a month.",["often","always","sometimes"],2],["She is ___ late. (0%)",["never","always","usually"],0],["___ do you visit your cousins? Once a week.",["How often","How many","How old"],0],["We ___ to the park on Fridays.",["usually go","go usually","usually goes"],0],["Choose the correct sentence.",["He often is happy.","He is often happy.","He is happy often."],1]]},
+{id:"u2a",u:2,ic:"🏃",t:"Present Progressive",ar:"المضارع المستمر",
+ intro:"نستخدمه لما يحدث الآن، في هذه اللحظة. Look! He is running.",
+ cards:[["I am reading","أنا أقرأ الآن","📖"],["She is riding","هي تركب الآن","🚲"],["They are catching","هم يلتقطون الآن","🤾"]],
+ rules:[{h:"الصيغة",p:"<b class=en>am / is / are + verb + ing</b><br>I ← am، he / she / it ← is، we / you / they ← are.",ex:["I am reading a comic book.","She is riding a bike.","They are catching the ball."]},{h:"طريقة إضافة ing",p:"الفعل العادي: أضف <b class=en>ing</b>.<br>ينتهي بـ e: احذف e ثم أضف ing (<b class=en>wake → waking</b>).<br>فعل قصير: ضاعف الحرف الأخير (<b class=en>get → getting</b>، <b class=en>run → running</b>).",ex:["wake → waking","get → getting","run → running"]}],
+ quiz:[["Look! The boy ___ a bike.",["is riding","rides","are riding"],0],["I ___ my comic book now.",["is reading","am reading","reads"],1],["They ___ the bus.",["is getting on","are getting on","am getting on"],1],["wake + ing =",["wakeing","waking","wakking"],1],["get + ing =",["geting","getting","geteing"],1],["Is she getting dressed? Yes, she ___ .",["is","does","are"],0]]},
+{id:"u2b",u:2,ic:"🗑️",t:"Chores & Routine Words",ar:"مفردات الروتين والأعمال",
+ intro:"كلمات من الوحدة الثانية. حاول أن ترتبها كما تفعل كل صباح.",
+ cards:[["wake up","يستيقظ","⏰"],["get up","يقوم من السرير","🛏️"],["get dressed","يرتدي ملابسه","👕"],["get undressed","يخلع ملابسه","🩳"],["get on","يصعد إلى","🚌"],["get off","ينزل من","🚏"],["catch","يلتقط / يمسك","🤾"],["ride","يركب","🚲"],["comic book","قصة مصورة","📖"],["grandparents","الجد والجدة","👵"],["leaves","أوراق الشجر","🍂"],["trash can","سلة المهملات","🗑️"]],
+ rules:[{h:"get on / get off",p:"<b class=en>get on</b> للصعود إلى الحافلة أو القطار، و<b class=en>get off</b> للنزول منها.",ex:["I get on the bus at seven.","He gets off the bus at school."]},{h:"ترتيب الصباح",p:"نقول: استيقظ ثم قم من السرير ثم ارتدِ ملابسك.",ex:["wake up","get up","get dressed"]}],
+ quiz:[["We put rubbish in the ___ .",["trash can","comic book","leaves"],0],["In autumn, ___ fall from the trees.",["leaves","grandparents","trash can"],0],["First I wake up, then I ___ out of bed.",["get up","get off","catch"],0],["Take off clothes = get ___ .",["dressed","undressed","off"],1],["Leave the bus = get ___ the bus.",["on","off","up"],1],["A story with pictures is a ___ .",["comic book","trash can","leaf"],0]]},
+{id:"u3a",u:3,ic:"🧗",t:"Past Simple: Regular Verbs",ar:"الماضي البسيط: الأفعال المنتظمة",
+ intro:"نتحدث عن شيء حدث وانتهى (أمس، الأسبوع الماضي). في الأفعال المنتظمة نضيف ed.",
+ cards:[["drop → dropped","يُسقط","⬇️"],["carry → carried","يحمل","🧳"],["climb → climbed","يتسلق","🧗"],["jump → jumped","يقفز","🤸"],["shout → shouted","يصرخ","📢"],["prefer → preferred","يفضّل","⭐"],["dream → dreamed","يحلم","💭"],["score → scored","يسجل هدفًا","⚽"],["laugh → laughed","يضحك","😂"]],
+ rules:[{h:"القاعدة العامة",p:"أضف <b class=en>ed</b> لآخر الفعل.",ex:["I jumped over the box.","They shouted loudly.","We laughed at the joke."]},{h:"حالات خاصة",p:"ينتهي بـ e: أضف <b class=en>d</b> فقط (score → scored).<br>حرف ساكن + y: غيّر y إلى <b class=en>ied</b> (carry → carried).<br>فعل قصير: ضاعف الحرف (drop → dropped، prefer → preferred).",ex:["score → scored","carry → carried","drop → dropped"]}],
+ quiz:[["Yesterday, I ___ the ball.",["dropped","droped","drop"],0],["She ___ a heavy bag last week.",["carryed","carried","carry"],1],["He ___ the mountain.",["climbed","climb","climbing"],0],["We ___ at the funny joke.",["laughs","laughed","laughing"],1],["The past of score is ___ .",["scoreed","scored","scorred"],1],["The children ___ loudly.",["shouted","shout","shouting"],0]]},
+{id:"u3b",u:3,ic:"🚶",t:"Past Simple: Irregular Verbs",ar:"الماضي البسيط: الأفعال الشاذة",
+ intro:"بعض الأفعال لا تأخذ ed. تتغير كلمتها كلها، ولهذا نحفظها.",
+ cards:[["go → went","يذهب","🚶"],["eat → ate","يأكل","🍽️"],["see → saw","يرى","👀"],["have → had","يملك","🤲"],["make → made","يصنع","🛠️"],["come → came","يأتي","👋"],["take → took","يأخذ","📸"],["give → gave","يعطي","🎁"]],
+ rules:[{h:"احفظها كأزواج",p:"لا نضيف ed هنا. نستخدم الشكل الثاني كما هو.",ex:["I went to school yesterday.","She ate an apple.","We saw a big lion."]}],
+ quiz:[["Yesterday I ___ to school.",["goed","went","go"],1],["She ___ an apple at lunch.",["ate","eated","eat"],0],["We ___ a big lion at the zoo.",["see","seed","saw"],2],["He ___ a cake for his mom.",["maked","made","make"],1],["They ___ home early.",["came","comed","come"],0],["The past of take is ___ .",["taked","took","tooken"],1]]},
+{id:"u3c",u:3,ic:"❓",t:"Past Simple: Negative & Questions",ar:"النفي والسؤال في الماضي",
+ intro:"في النفي والسؤال نستخدم did، وبعدها يرجع الفعل إلى شكله الأول بدون ed.",
+ cards:[["didn't","لم (نفي)","🚫"],["Did ...?","هل ...؟ (سؤال)","❓"],["Yes, I did.","نعم فعلت","✅"],["No, I didn't.","لا لم أفعل","❌"]],
+ rules:[{h:"النفي",p:"<b class=en>didn't + الفعل الأول</b>",ex:["I didn't climb the tree.","She didn't eat lunch."]},{h:"السؤال والإجابة",p:"<b class=en>Did + الفاعل + الفعل الأول؟</b>",ex:["Did you jump? Yes, I did.","Did he go home? No, he didn't."]}],
+ quiz:[["I ___ climb the tree.",["didn't","wasn't","doesn't"],0],["She didn't ___ the window.",["broke","break","breaks"],1],["___ you go to the park yesterday?",["Do","Did","Does"],1],["Did he eat lunch? No, he ___ .",["didn't","doesn't","wasn't"],0],["Choose the correct sentence.",["He didn't went home.","He didn't go home.","He no went home."],1],["Did they laugh? Yes, they ___ .",["did","do","laughed"],0]]},
+{id:"u4a",u:4,ic:"🎮",t:"Gerunds: like + V-ing",ar:"الفعل مع ing بعد like",
+ intro:"بعد like و don't like و prefer نضيف ing للفعل التالي.",
+ cards:[["go shopping","يتسوق","🛍️"],["make a model","يصنع مجسمًا","🏗️"],["play board games","يلعب ألعاب الطاولة","♟️"],["play video games","يلعب ألعاب الفيديو","🎮"],["take photos","يلتقط صورًا","📷"],["catch the ball","يمسك الكرة","🥎"],["hide","يختبئ","🫣"],["inside","في الداخل","🏠"],["outside","في الخارج","🌳"],["texting","إرسال الرسائل","📱"],["vlogging","تصوير فيديو يومي","🎥"]],
+ rules:[{h:"القاعدة",p:"<b class=en>like / don't like / prefer + verb + ing</b>",ex:["I like playing video games.","She doesn't like hiding.","He prefers taking photos."]},{h:"الإملاء",p:"ينتهي بـ e: احذفها (make → making، take → taking). فعل قصير: ضاعف الحرف (shop → shopping).",ex:["make → making","take → taking","shop → shopping"]}],
+ quiz:[["I like ___ photos.",["take","taking","took"],1],["She prefers ___ board games.",["play","playing","played"],1],["He doesn't like ___ .",["going shopping","go shopping","goes shopping"],0],["My brother likes ___ a model.",["make","making","makes"],1],["The opposite of outside is ___ .",["inside","upstairs","hide"],0],["We prefer ___ video games after school.",["playing","play","played"],0]]},
+{id:"u4b",u:4,ic:"🐢",t:"Adverbs of Manner",ar:"ظروف الحال (كيف؟)",
+ intro:"الحال يصف كيف نفعل الشيء. نحوّل الصفة إلى حال بإضافة ly.",
+ cards:[["quick → quickly","بسرعة","🏃"],["slow → slowly","ببطء","🐢"],["careful → carefully","بحذر","🧐"],["happy → happily","بسعادة","😄"],["loud → loudly","بصوت عالٍ","📢"],["quiet → quietly","بهدوء","🤫"],["good → well","جيدًا","👍"],["fast → fast","بسرعة","🚀"],["hard → hard","بجد","💪"]],
+ rules:[{h:"القاعدة",p:"صفة + <b class=en>ly</b>. إذا انتهت بـ y بعد حرف ساكن: غيّرها إلى <b class=en>ily</b>.",ex:["The turtle walks slowly.","She smiled happily."]},{h:"كلمات مختلفة",p:"<b class=en>good ← well</b> وتبقى <b class=en>fast</b> و <b class=en>hard</b> كما هي.",ex:["He plays well.","They run fast.","We work hard."]}],
+ quiz:[["The turtle walks ___ .",["slow","slowly","slowness"],1],["She sings ___ . Everyone loves her voice.",["good","well","goodly"],1],["He ran ___ to catch the bus.",["quick","quickly","quickily"],1],["The baby sleeps ___ .",["quietly","quiet","quietily"],0],["happy → ___",["happyly","happily","happiy"],1],["They worked ___ .",["hardly","hard","harder"],1]]},
+{id:"u4c",u:4,ic:"🔗",t:"Conjunctions",ar:"أدوات الربط",
+ intro:"أدوات الربط تجمع جملتين في جملة واحدة. لكل أداة عمل مختلف.",
+ cards:[["and","و (إضافة)","➕"],["but","لكن (تعارض)","↔️"],["so","لذلك (نتيجة)","➡️"],["because","لأن (سبب)","⬅️"],["when","عندما (وقت)","⏰"]],
+ rules:[{h:"متى نستخدم كل أداة؟",p:"<b class=en>and</b> نضيف فكرة. <b class=en>but</b> فكرة مختلفة. <b class=en>so</b> النتيجة. <b class=en>because</b> السبب. <b class=en>when</b> الوقت.",ex:["I like apples and bananas.","He is small, but he is strong.","It was raining, so we stayed inside.","I was happy because I got a gift.","Call me when you get home."]}],
+ quiz:[["I like apples ___ bananas.",["and","but","so"],0],["He is small, ___ he is strong.",["so","but","because"],1],["It was raining, ___ we stayed inside.",["so","but","when"],0],["I was happy ___ I got a gift.",["because","but","so"],0],["Call me ___ you get home.",["when","but","so"],0],["She is tired ___ she worked all day.",["so","because","and"],1]]}
+];
+
+var app=document.getElementById("app");
+var P={};
+try{P=JSON.parse(localStorage.getItem("g4eng")||"{}")}catch(e){P={}}
+function save(){try{localStorage.setItem("g4eng",JSON.stringify(P))}catch(e){}}
+function say(t){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(String(t).replace(/___/g,"blank").replace(/→/g,"becomes"));u.lang="en-US";u.rate=.8;speechSynthesis.speak(u)}catch(e){}}
+function stars(n){return "★".repeat(n)+"☆".repeat(3-n)}
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function totalStars(){var s=0;LESSONS.forEach(function(l){s+=P[l.id]||0});return s}
+function updTot(){document.getElementById("tot").innerHTML="★ <span>"+totalStars()+" / "+LESSONS.length*3+"</span>"}
+function byId(id){return LESSONS.filter(function(l){return l.id===id})[0]}
+function uc(n){return UNITS[n-1].c}
+function speakBtn(t){return '<button class="sp" data-say="'+esc(t)+'" aria-label="Listen" style="background:none;color:var(--accent);font-size:1.1rem">🔊</button>'}
+
+document.addEventListener("click",function(e){
+  var s=e.target.closest("[data-say]");
+  if(s){say(s.getAttribute("data-say"));return}
+});
+
+function home(){
+  window.scrollTo(0,0);updTot();
+  var h='<section class="hero"><h1>تعلّم الإنجليزي خطوة بخطوة</h1><p>اختر درسًا، اقرأ الشرح، استمع للنطق، ثم جرّب الأسئلة واجمع النجوم.</p><button class="btn" id="chal">تحدّي الوحدات 1 – 4 (10 أسئلة)</button></section>';
+  UNITS.forEach(function(u){
+    h+='<section class="unit" style="--uc:'+u.c+'"><h2><i>Unit '+u.n+'</i><b>'+u.en+'</b></h2><div class="tiles">';
+    LESSONS.filter(function(l){return l.u===u.n}).forEach(function(l){
+      h+='<button class="tile" data-l="'+l.id+'"><span class="ic">'+l.ic+'</span><span class="tt">'+l.t+'</span><span class="ar">'+l.ar+'</span><span class="st">'+stars(P[l.id]||0)+'</span></button>';
+    });
+    h+='</div></section>';
+  });
+  app.innerHTML=h;
+  app.querySelectorAll("[data-l]").forEach(function(b){b.onclick=function(){lesson(b.getAttribute("data-l"))}});
+  document.getElementById("chal").onclick=function(){
+    var all=[];LESSONS.forEach(function(l){l.quiz.forEach(function(q){all.push(q)})});
+    runQuiz(shuffle(all).slice(0,10),"تحدّي الوحدات",null,"var(--accent)");
+  };
+}
+
+function lesson(id){
+  var l=byId(id);window.scrollTo(0,0);
+  var h='<button class="back" id="bk">← كل الدروس</button>';
+  h+='<div class="lh" style="--uc:'+uc(l.u)+'"><span class="ic">'+l.ic+'</span><div><h1>'+l.t+'</h1><small>Unit '+l.u+' – '+l.ar+'</small></div></div>';
+  h+='<div class="intro">'+l.intro+'</div>';
+  h+='<section class="sec" style="--uc:'+uc(l.u)+'"><h3>الكلمات والأمثلة</h3><div class="cards">';
+  l.cards.forEach(function(c){h+='<button class="card" data-say="'+esc(c[0])+'"><span class="em">'+c[2]+'</span><span class="en">'+c[0]+'</span><span class="ar">'+c[1]+'</span><span class="sp">🔊 اسمع</span></button>'});
+  h+='</div></section><section class="sec" style="--uc:'+uc(l.u)+'"><h3>الشرح</h3>';
+  l.rules.forEach(function(r){
+    h+='<div class="rule"><h4>'+r.h+'</h4><p>'+r.p+'</p><div class="ex">';
+    r.ex.forEach(function(x){h+='<div class="exl"><span>'+x+'</span>'+speakBtn(x)+'</div>'});
+    h+='</div></div>';
+  });
+  h+='</section><div class="cta"><button class="btn" id="go">ابدأ التدريب ←</button></div>';
+  app.innerHTML=h;
+  document.getElementById("bk").onclick=home;
+  document.getElementById("go").onclick=function(){runQuiz(shuffle(l.quiz),l.t,l.id,uc(l.u))};
+}
+
+function runQuiz(qs,title,id,color){
+  var i=0,score=0;
+  function show(){
+    window.scrollTo(0,0);
+    var q=qs[i];var correct=q[1][q[2]];var opts=shuffle(q[1]);
+    var h='<button class="back" id="bk">← خروج</button><div class="qwrap"><div class="bar"><i style="width:'+(i/qs.length*100)+'%"></i></div>';
+    h+='<div class="qn">'+title+' — السؤال '+(i+1)+' من '+qs.length+'</div>';
+    h+='<div class="q"><span>'+esc(q[0])+'</span>'+speakBtn(q[0])+'</div><div class="opts">';
+    opts.forEach(function(o){h+='<button class="opt" data-o="'+esc(o)+'">'+esc(o)+'</button>'});
+    h+='</div><div class="fb" id="fb" aria-live="polite"></div><div class="cta" id="nx"></div></div>';
+    app.innerHTML=h;
+    document.getElementById("bk").onclick=function(){id?lesson(id):home()};
+    var done=false;
+    app.querySelectorAll(".opt").forEach(function(b){
+      b.onclick=function(){
+        if(done)return;done=true;
+        var ok=b.getAttribute("data-o")===correct;
+        if(ok)score++;
+        app.querySelectorAll(".opt").forEach(function(x){
+          x.disabled=true;
+          if(x.getAttribute("data-o")===correct)x.classList.add("ok");
+        });
+        if(!ok)b.classList.add("no");
+        var fb=document.getElementById("fb");
+        fb.className="fb "+(ok?"ok":"no");
+        fb.innerHTML=ok?"أحسنت! إجابة صحيحة ✓":'الإجابة الصحيحة: <span class="en">'+esc(correct)+'</span>';
+        if(ok)say(q[0].replace("___",correct));
+        var nx=document.getElementById("nx");
+        nx.innerHTML='<button class="btn" id="nb">'+(i+1<qs.length?"التالي ←":"شاهد النتيجة")+'</button>';
+        document.getElementById("nb").onclick=function(){i++;i<qs.length?show():finish()};
+        document.getElementById("nb").focus();
+      };
+    });
+  }
+  function finish(){
+    window.scrollTo(0,0);
+    var pct=score/qs.length;var st=pct>=1?3:pct>=.8?2:pct>=.5?1:0;
+    if(id&&st>(P[id]||0)){P[id]=st;save()}
+    updTot();
+    var msg=st===3?"ممتاز! أنت بطل هذا الدرس":st===2?"عمل رائع! حاول مرة أخرى للنجمة الثالثة":st===1?"جيد. راجع الشرح وجرّب مرة ثانية":"لا بأس. اقرأ الشرح مرة أخرى ثم حاول";
+    var h='<div class="qwrap res"><div class="big">'+stars(st)+'</div><h2>'+score+' من '+qs.length+'</h2><p>'+msg+'</p><div class="row">';
+    h+='<button class="btn" id="re">أعد المحاولة</button>';
+    if(id)h+='<button class="btn alt" id="ex">راجع الشرح</button>';
+    h+='<button class="btn alt" id="hm">كل الدروس</button></div></div>';
+    app.innerHTML=h;
+    document.getElementById("re").onclick=function(){
+      if(id)runQuiz(shuffle(byId(id).quiz),title,id,color);
+      else{var all=[];LESSONS.forEach(function(l){l.quiz.forEach(function(q){all.push(q)})});runQuiz(shuffle(all).slice(0,10),title,null,color)}
+    };
+    if(id)document.getElementById("ex").onclick=function(){lesson(id)};
+    document.getElementById("hm").onclick=home;
+  }
+  show();
+}
+home();
+</script>
