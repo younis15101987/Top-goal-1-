@@ -1,0 +1,1036 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F1F4F8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1520" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="سلّم القراءة">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>سلّم القراءة</title>
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAJ1UlEQVR4AeydeWwUVRzH9y61QGsp0EsoVIE2WgUth3ggIKAQNSECFRTUeARIFBUVRcT7IioKTRWVPxAUBLxQoohX1AQsEaFylgK1tECFhbYUulu6TpaktNPZzvFm5r0377t52cy8/V3v+/2wbUi39aRkXcnv6pI1gN/h2Z/c48IDCsRQAHDEEAbbLhfgAAUxFQAcMaXBC4ADDMRUAHDElAYvAA4DDIiSAjhEcdrAOQGHAdFESQEcojht4JyAw4BooqQADlGcNnBOwGFANFFSAIcoThs4p6lwGOiPFIYVABwMm0N7NMBB2wGG+wMOhs2hPRrgoO0Aw/0BB8Pm0B4NcNB2gOH+gIO2OQz3BxwMm0N7NMBB2wGG+wMOhs2hPRrgoO0Aw/0BB8Pm0B4NcNB2gOH+gINhc2iPxi4ctJVBf3xWFgzEVgDvHLG1Ef4VwCE8ArEFAByxtRH+FcBhEwIZSf7ZN6Yunpi1/O5s9TUt+83xPe8b2u0Cv9um+ZTaAA4lVUzd83nc9w7p+u2Mfg9ckzo6N2lQVif11avTLXkXPjEqff3MnGuyO5k6jo5igEOHWMZCs7rEPToyLSHgNZCekRR4flxmvF+rTQZatJNCp2s7AznvpamDUwI+4zr3SI4b0bczFVmMD01lXB6b5qTGE46dk9aBsIKxdMBhTDcdWSkJPh3RSqEpCX6lbcv3AIflEvPbAHDw653lkwMOyyXmtwHg4Nc7yycXBA7LdXRkA8DhSFvNORTgMEdHR1YBHI601ZxDAQ5zdHRkFcDhSFvNORTgMEdHR1YBHI601ZRD4afPzZHRmVXwzuFMX005FeAwRUZnFgEczvTVlFMBDlNkdGYRwOFMX005FeBQlrFDIKFn9z79evRXXX0y81IS05SrcL4LOOQGer2+guEzi2atf27aB08WLFRYrTefmrxowYMrFzy4Kjs9V16L83vA0crAxITkp+9YPDp/QqtdDTcpialz7nj3uryxGmK5CQEcrawanDOyd3pOqy3NNz6vf9zgKR38pB9E0NzQ8kBPxBXhd7kiJn+UdGDOcBLJu12YcclFl5FUYCrX43a5OV5uM8V0u9yZXXsTVuzR7RLCCuyk48vKeS+kd9A4P+lny/y+wPmKnF8BDs4NtHJ8wGGlupzXNhMOzqXA+HIFAIdcEdw3KwA4mqXAhVwBwCFXBPfNCgCOZilwIVcAcMgVwX2zAoCjWQpcyBUAHHJFbL5nuR3gYNkdyrMBDsoGsNwecLDsDuXZAAdlA1huDzhYdofybICDsgEstwccLLtDeTZm4aCsC9pLCnAPR1x8516Xjsi79s4rR96vuvoPu+fiK27qnJzpwkODAnzD0WfAuImPrB01+bUhNz901Yj7VdfA0dNHTHxhwqzV+aNneHx0ftu8BlNYCeEYjvTs/GHj58V3TNKrpdfnGzDs7ryhk/Umihbv4ffAA0dNd3uMzz9ozEwf8c+a86uelsmNi6uluoUxbndyKuknRJLTLrZwQv5L8wpHYkpPf4D0MyZd0vry76CFJ+AVjrONDeSqmFKEfAzzKphciVc4TJYB5ZQUABxKqmAvqgDgiMqAJyUFAIeSKtiLKgA4ojLgSUkBwKGkCvaiCgCOqAx4UlJADDiUTo49VQUAh6pE4gYADnG9Vz054FCVSNwAwCGu96onBxyqEokbADjE9V715IBDVSJRA1wuwCGu96onBxyqEokbADjE9V715DbC4XFnThh2+dsz81c8M/iz51RX/vK5UnDG+OtdHrfqMRBghQI2weHtGJ/77NTM22+Iz+jq9fu0nMQb8EvBF00anjP3Lm/HC7SkIMZcBWyCI/3WoZ1zexkbPfGy3um3Xm0sF1kkCtgBR8TtTr1pEMmU3ccMkoqQVECuAQXsgCM+vYs3juivkPg6BKQiBo5nRYo4Ne2AI5DU0UX8CJhRxIWHHgXsgEPPPIhlSAHAwZAZrI0COFhzhKF5AAdDZrA2CuBgzRGG5gEcDJnB2igmwsHa0TAPqQKAg1RBB+cDDgebS3o0wEGqoIPzAYeDzSU9GuAgVdDB+YDDweaSHg1wkCpIls90NuBg2h66wwEOuvoz3R1wMG0P3eEAB139me4OOJi2h+5wgIOu/kx3BxxM20N3OFbhoKsKukcVABxRGfCkpADgUFIFe1EFAEdUBjwpKWAHHHWlhyJNTUrdte5J6XV7D7WMrgtWnao91nLHwPWR8hJZ1r7KHbIdvbf7Kv+RpWw9VC/b0XtLXkFvx3PxdsDR1BAObtlzrp+x5+ObdjSFwrLcsm0bZDu6bo+Wl5ysPiBL2bzzR9mOrtvqk1V7/90uS/lme1C2o+u25nTjT7trdKWYFWwHHNKs+99fFwrWShcGVkOwtuy9r9ombv5u0bHDpW33teyEQ2c2fDKnbeT3xZ+V7N/cdl/LTlOkqfDLZ8+ET8uCN+yqWbP1uGxT++28dRWHa+T/MLSnk0TaBEf4RO3WhxdVrd8UrtXxHisFV371x98PLzp7SuHP/TWGz6xeOKl44wenav/TLkG4oX5n8ZefvnFb3YmqtlkRV2TBqseWb3znaLDVV7G2kS13Qo0Nf+7+ec6SKfurdrXcb75+4vPyWasP7j6i4+xS7m+lNbe9t3tdyQnpWtMyO8gmOKSxm+rPHPzo2+J7X982u2jH/KWqSwqTgsuXfSclSumx1pYfij5+ecyqtyZ8veQB1bV28dSP5l/365oX6uva42lD8erH3y+YXTTp1U8eUl0vLps+Y+HYxV/MOxKsiDWktP/19uDYwj1D3iiZvLRUdRV8uOfyl7ZNW1ZWUil/H5JK2bbsg+PckdyRSP2Bqpp/DqguKUwKPpel+hw8WlZZtkV1VVfIv1tsp3L1ycpd5X+prtLKknBjqJ06LV+qrmvcdKBOdf1ZXn8qRPQtfMumhq/thsPwoEi0XwHAYb/m3HQEHNxYZf+glsAx8Kr+SwrfXLd2ORa5Aq+/PC89LdV+MqSOlsAxpeD2tNTuUnUscgVy+/W9ceT15HUMVLAEjrKDBw2MYl0K75UrKhT+S8aGQ1kCR2HR0gULC1esXItFrsDc+a9s/OlXG1Bo28ISOEKh0M+//L5i5RoscgW2bitpa5s9O5bAYc/o6GK1AoDDaoU5rg84ODbP6tEBh9UKc1wfcHBsnqWjS8UBhyQClrICgENZF+xKCgAOSQQsZQUAh7Iu2JUUABySCFjKCgAOZV2wKykAOCQRsJQVABzKusTeFegVwCGQ2XqPCjj0KiZQPOAQyGy9RwUcehUTKB5wCGS23qMCDr2KCRQPOAQyW+9RzYNDb2fEM68A4GDeInoDAg562jPfGXAwbxG9AQEHPe2Z7ww4mLeI3oD/AwAA//8l2NVAAAAABklEQVQDAN+b6SCNwf3dAAAAAElFTkSuQmCC">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" media="print" onload="this.media=\'all\'">
+<style>
+html{-webkit-text-size-adjust:100%;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;min-height:100vh}[hidden]{display:none!important}img{max-width:100%}
+
+/* Layout: one narrow reading column. Twelve levels read as steps of a single ladder, grouped by stage. */
+:root{
+  --bg:#F1F4F8; --surface:#FFFFFF; --surface2:#E7ECF3; --fg:#142033; --muted:#566579; --line:#D5DDE8;
+  --accent:#2457C5; --accent-fg:#FFFFFF; --accent-soft:#E3ECFC;
+  --good:#17804F; --good-soft:#DDF3E8; --bad:#B8322F; --bad-soft:#FBE4E3;
+  --l1:#0F7160; --l2:#2A64CF; --l3:#7149C6; --l4:#A24E0C;
+  --l1s:#DDF2EE; --l2s:#E1EAFB; --l3s:#EBE4F8; --l4s:#F8E7D9;
+  --font-ar:'IBM Plex Sans Arabic',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --font-en:'Atkinson Hyperlegible',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E1520; --surface:#162131; --surface2:#1E2C40; --fg:#E7EDF6; --muted:#9AABC0; --line:#2A3A52;
+    --accent:#7BA7FF; --accent-fg:#0E1520; --accent-soft:#1F3157;
+    --good:#4CC38A; --good-soft:#173A2B; --bad:#FF8A84; --bad-soft:#44201F;
+    --l1:#4CCBB4; --l2:#7BA7FF; --l3:#B497F5; --l4:#F0A163;
+    --l1s:#14332D; --l2s:#1B2D52; --l3s:#2B2350; --l4s:#3F2A18;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0E1520; --surface:#162131; --surface2:#1E2C40; --fg:#E7EDF6; --muted:#9AABC0; --line:#2A3A52;
+  --accent:#7BA7FF; --accent-fg:#0E1520; --accent-soft:#1F3157;
+  --good:#4CC38A; --good-soft:#173A2B; --bad:#FF8A84; --bad-soft:#44201F;
+  --l1:#4CCBB4; --l2:#7BA7FF; --l3:#B497F5; --l4:#F0A163;
+  --l1s:#14332D; --l2s:#1B2D52; --l3s:#2B2350; --l4s:#3F2A18;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-ar);font-size:16px;line-height:1.65;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.en{font-family:var(--font-en)}
+.wrap{max-width:760px;margin:0 auto;padding-block:20px 80px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.lv1{--lc:var(--l1);--lcs:var(--l1s)}
+.lv2{--lc:var(--l2);--lcs:var(--l2s)}
+.lv3{--lc:var(--l3);--lcs:var(--l3s)}
+.lv4{--lc:var(--l4);--lcs:var(--l4s)}
+
+/* home */
+.hero{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-bottom:20px}
+.ladder{flex:none;width:132px;height:auto;max-width:100%}
+.hero h1{font-size:1.9rem;line-height:1.25;margin:0 0 6px;font-weight:700;text-wrap:balance}
+.lead{margin:0;color:var(--muted);max-width:46ch}
+.hero>div{min-width:0;flex:1 1 220px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:24px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.stat b{display:block;font-size:1.5rem;line-height:1.3;font-variant-numeric:tabular-nums}
+.stat span{font-size:.82rem;color:var(--muted)}
+.sec{font-size:1rem;margin:22px 0 10px;color:var(--muted);font-weight:600}
+.sec:first-of-type{margin-top:0}
+.lcard{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;width:100%;text-align:start;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
+.badge{display:grid;place-items:center;min-width:60px;height:56px;padding:0 6px;border-radius:12px;background:var(--lcs);color:var(--lc);font-weight:700;font-size:1.05rem;font-family:var(--font-en)}
+.ltitle{display:block;font-weight:600}
+.ldesc{display:block;color:var(--muted);font-size:.9rem}
+.meter{display:block;height:6px;border-radius:99px;background:var(--surface2);margin:10px 0 8px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--lc,var(--accent));border-radius:99px}
+.lmeta{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:.82rem;color:var(--muted)}
+.pill{display:inline-block;margin-inline-start:8px;background:var(--accent);color:var(--accent-fg);font-size:.72rem;padding:0 9px;border-radius:99px;font-weight:600;vertical-align:middle}
+.foot{color:var(--muted);font-size:.85rem;margin:20px 2px 0}
+
+/* shared */
+.top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.top .ttl{font-weight:700;font-size:1.2rem;line-height:1.3;min-width:0;flex:1}
+.top .sub{display:block;font-size:.85rem;font-weight:400;color:var(--muted)}
+.chip{display:inline-grid;place-items:center;min-width:44px;height:30px;padding:0 8px;border-radius:8px;background:var(--lcs);color:var(--lc);font-weight:700;font-size:.85rem;font-family:var(--font-en)}
+.ibtn{display:inline-grid;place-items:center;flex:none;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--fg)}
+.ibtn.sv.on{color:var(--lc,var(--accent));background:var(--lcs,var(--accent-soft));border-color:var(--lc,var(--accent))}
+.ibtn.sv.on svg path{fill:currentColor}
+.tabs,.seg{display:grid;gap:4px;background:var(--surface2);padding:4px;border-radius:12px;margin-bottom:16px}
+.tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+.seg{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tab{border:0;background:none;padding:9px 6px;border-radius:9px;font-weight:600;color:var(--muted)}
+.tab[aria-selected="true"]{background:var(--surface);color:var(--lc,var(--accent));box-shadow:0 1px 2px rgba(0,0,0,.14)}
+.btn{display:block;width:100%;border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:12px 18px;font-weight:600;text-align:center}
+.btn.primary{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.btns{display:grid;gap:8px;margin:14px 0}
+.btns.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.note{color:var(--muted);font-size:.88rem;margin:6px 2px}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:12px;padding:16px;color:var(--muted);margin-bottom:12px}
+h3.grp{font-size:.95rem;margin:18px 2px 8px;color:var(--muted);font-weight:600}
+
+/* lists */
+.pcard{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;text-align:start;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px}
+.pnum{width:36px;height:36px;border-radius:50%;background:var(--lcs);color:var(--lc);display:grid;place-items:center;font-weight:700}
+.pt{display:block;font-weight:700;font-size:1.05rem}
+.pa{display:block;color:var(--muted);font-size:.85rem}
+.pst{font-size:.85rem;color:var(--muted);font-weight:600}
+.pst.ok{color:var(--good)}
+
+/* words */
+.wrow{display:flex;align-items:center;gap:10px;padding:10px 12px;background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+.wmain{flex:1;min-width:0}
+.wen{font-weight:700;font-size:1.05rem}
+.wpos{font-size:.75rem;color:var(--muted);margin-inline-start:8px}
+.war{display:block;color:var(--muted)}
+.wemo{flex:none;font-size:1.7rem;line-height:1;width:38px;text-align:center}
+.iltr{flex:none;min-width:46px;height:46px;padding:0 6px;border-radius:10px;background:var(--lcs);color:var(--lc);display:grid;place-items:center;font-weight:700;font-size:1.25rem;font-family:var(--font-en)}
+.addf{display:grid;gap:8px;margin-top:8px}
+input[type=text]{font:inherit;width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--surface);color:var(--fg)}
+.msg{min-height:1.4em;margin:2px 2px 0;font-size:.88rem;color:var(--bad)}
+
+/* reader */
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tbtn{display:inline-flex;gap:6px;align-items:center;padding:8px 12px;border:1px solid var(--line);background:var(--surface);border-radius:10px;font-size:.9rem}
+.tbtn[aria-pressed="true"]{background:var(--lcs);color:var(--lc);border-color:var(--lc);font-weight:700}
+.audio{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:14px}
+.audio .tools{margin:0 0 8px;align-items:center}
+.audio .tools:last-of-type{margin-bottom:0}
+.audio .lbl{color:var(--muted);font-size:.88rem;min-width:52px}
+.audio .note{margin:8px 0 0}
+.diag{margin-top:8px}.diag summary{cursor:pointer;color:var(--muted);font-size:.88rem;padding:4px 0}
+#diag{direction:ltr;text-align:left;white-space:pre-wrap;word-break:break-word;font-size:.74rem;border:1px solid var(--line);border-radius:8px;padding:8px;margin:8px 0 0;min-height:1.5em}
+.passage{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;line-height:1.9}
+.passage p{margin:0 0 .9em}
+.passage p:last-child{margin:0}
+.kw{background:none;border:0;padding:0 1px;font:inherit;color:inherit;border-bottom:2px dotted var(--lc);border-radius:2px}
+.kw.on{background:var(--lcs);border-bottom-style:solid}
+.hint{color:var(--muted);font-size:.88rem;margin:10px 2px 6px}
+
+/* quiz */
+.qhead{display:flex;justify-content:space-between;color:var(--muted);font-size:.9rem;margin-bottom:2px}
+.qcard{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:12px}
+.qinstr{color:var(--muted);font-size:.88rem;margin:0 0 6px}
+.qemoji{font-size:3rem;line-height:1.2;text-align:center;margin:4px 0}
+.qprompt{font-size:1.3rem;font-weight:700;line-height:1.45;margin:0 0 14px}
+.qplay{margin:0 0 14px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:10px 12px;border:1.5px solid var(--line);background:var(--surface);border-radius:12px;text-align:start;font-size:1.05rem}
+.opt .ch{flex:none;width:28px;height:28px;border-radius:8px;background:var(--surface2);display:grid;place-items:center;font-size:.85rem;font-weight:700;color:var(--muted)}
+.opt .tx{flex:1;min-width:0}
+.opt.good{border-color:var(--good);background:var(--good-soft)}
+.opt.bad{border-color:var(--bad);background:var(--bad-soft)}
+.opt.dim{opacity:.6}
+.opt .res{flex:none;display:grid;place-items:center}
+.opt.good .res{color:var(--good)}
+.opt.bad .res{color:var(--bad)}
+.fb{margin:12px 0 0;padding:10px 12px;border-radius:10px;font-weight:600}
+.fb.good{background:var(--good-soft);color:var(--good)}
+.fb.bad{background:var(--bad-soft);color:var(--bad)}
+details.txt{margin:0 0 14px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--bg)}
+details.txt summary{cursor:pointer;font-weight:600;color:var(--muted)}
+details.txt p{margin:10px 0 0;line-height:1.8}
+.score{font-size:3.2rem;font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
+.rcard{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center;margin-bottom:14px}
+.rtag{display:inline-block;margin-top:8px;padding:3px 12px;border-radius:99px;font-weight:600;font-size:.9rem}
+.rtag.good{background:var(--good-soft);color:var(--good)}
+.rtag.bad{background:var(--bad-soft);color:var(--bad)}
+.miss{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:8px}
+.miss b{display:block}
+.miss span{color:var(--muted);font-size:.92rem}
+
+/* sentence ordering */
+.ordsel{display:flex;flex-wrap:wrap;gap:8px;min-height:64px;padding:10px;border:1.5px dashed var(--line);border-radius:12px;background:var(--bg);align-items:center;margin-bottom:12px}
+.ordph{color:var(--muted);font-size:.9rem;font-family:var(--font-ar)}
+.ordpool{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.cw{min-height:46px;padding:8px 14px;border:1.5px solid var(--line);background:var(--surface);border-radius:10px;font-size:1.1rem;font-family:var(--font-en)}
+.cw.sel{background:var(--accent-soft);border-color:var(--accent)}
+.cw[disabled]{opacity:.65;cursor:default}
+.ordsel.good{border-color:var(--good);background:var(--good-soft)}
+.ordsel.bad{border-color:var(--bad);background:var(--bad-soft)}
+
+/* flashcards */
+.flash{display:grid;place-items:center;align-content:center;gap:8px;min-height:230px;width:100%;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;text-align:center}
+.flash .big{font-size:2.3rem;font-weight:700;line-height:1.2}
+.flash .emo{font-size:3rem;line-height:1.1}
+.flash .tip{color:var(--muted);font-size:.88rem}
+
+/* word sheet */
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);border-top:1px solid var(--line);border-radius:18px 18px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.2);padding-top:14px;padding-bottom:calc(18px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.sheet-in{max-width:760px;margin:0 auto}
+.sh-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.sh-word{font-size:1.9rem;font-weight:700;line-height:1.2;display:flex;align-items:center;gap:10px}
+.sh-pos{color:var(--muted);font-size:.85rem}
+.sh-ar{font-size:1.4rem;font-weight:600;margin:6px 0 14px}
+
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media (max-width:380px){.hero h1{font-size:1.6rem}.stat b{font-size:1.25rem}.ladder{width:110px}}
+
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.tabs .tab{min-width:0;padding-left:4px;padding-right:4px}
+.xday{margin-top:12px}
+.xpairs{display:grid;grid-template-columns:1fr 1fr;gap:10px}.xpairs>div{display:grid;gap:10px;align-content:start}
+.xcell{min-height:56px;background:var(--surface);border:2px solid var(--line);border-radius:12px;padding:6px;overflow-wrap:anywhere}
+.xcell.sel{border-color:var(--lc);background:var(--lcs)}.xcell:disabled{background:var(--good-soft);border-color:var(--good);cursor:default}
+.xin{width:100%;font-size:20px;text-align:center;padding:12px;margin:10px 0;border:2px solid var(--line);border-radius:12px;background:var(--surface);color:var(--fg)}
+</style>
+</head>
+<body>
+<div class="wrap" id="app" dir="rtl" lang="ar"></div>
+<div class="sheet lv1" id="sheet" dir="rtl" lang="ar" role="dialog" aria-label="معنى الكلمة" hidden></div>
+<script>
+(function(){
+'use strict';
+
+const RAW=[{"id":"s0","cefr":"ABC","name":"الحروف والأصوات","desc":"اسمع الحرف وصوته وكلمة تبدأ به","grp":"g1","cls":"lv1","kind":"drill","itemPl":"حروف","sets":[{"id":"s0-1","title":"Letters A to E","ar":"الحروف A–E","mode":"start","items":[["apple","تفاحة","🍎","Aa","ay"],["ball","كرة","⚽","Bb","bee"],["cat","قطة","🐱","Cc","see"],["dog","كلب","🐶","Dd","dee"],["egg","بيضة","🥚","Ee","ee"]]},{"id":"s0-2","title":"Letters F to J","ar":"الحروف F–J","mode":"start","items":[["fish","سمكة","🐟","Ff","eff"],["grapes","عنب","🍇","Gg","jee"],["hat","قبعة","🎩","Hh","aitch"],["insect","حشرة","🐛","Ii","eye"],["juice","عصير","🧃","Jj","jay"]]},{"id":"s0-3","title":"Letters K to O","ar":"الحروف K–O","mode":"start","items":[["kite","طائرة ورقية","🪁","Kk","kay"],["lion","أسد","🦁","Ll","ell"],["moon","قمر","🌙","Mm","em"],["nose","أنف","👃","Nn","en"],["orange","برتقالة","🍊","Oo","oh"]]},{"id":"s0-4","title":"Letters P to T","ar":"الحروف P–T","mode":"start","items":[["pen","قلم","🖊️","Pp","pee"],["queen","ملكة","👑","Qq","cue"],["rain","مطر","🌧️","Rr","are"],["sun","شمس","☀️","Ss","ess"],["tree","شجرة","🌳","Tt","tee"]]},{"id":"s0-5","title":"Letters U to Z","ar":"الحروف U–Z","mode":"start","items":[["umbrella","مظلة","☂️","Uu","you"],["van","شاحنة صغيرة","🚐","Vv","vee"],["water","ماء","💧","Ww","double you"],["box","صندوق","📦","Xx","ex","يظهر الحرف x في آخر الكلمة"],["yellow","أصفر","🟡","Yy","why"],["zebra","حمار وحشي","🦓","Zz","zee"]]},{"id":"s0-6","title":"Short vowel sounds","ar":"أصوات الحروف المتحركة","mode":"in","items":[["bag","حقيبة","🎒","a",""],["bed","سرير","🛏️","e",""],["pig","خنزير","🐷","i",""],["pot","قدر","🍲","o",""],["cup","كوب","☕","u",""]]},{"id":"s0-7","title":"Letter pairs","ar":"أصوات الحروف المزدوجة","mode":"in","items":[["ship","سفينة","🚢","sh",""],["chair","كرسي","🪑","ch",""],["thumb","إبهام","👍","th",""],["duck","بطة","🦆","ck",""],["ring","خاتم","💍","ng",""],["phone","هاتف","📱","ph",""]]}]},{"id":"w1","cefr":"WORD","name":"الكلمات","desc":"كلمات الحياة اليومية مع الصورة والنطق","grp":"g1","cls":"lv1","kind":"drill","itemPl":"كلمات","sets":[{"id":"w1-1","title":"Colors","ar":"الألوان","mode":"start","items":[["red","أحمر","🔴"],["blue","أزرق","🔵"],["green","أخضر","🟢"],["yellow","أصفر","🟡"],["black","أسود","⚫"],["white","أبيض","⚪"],["orange","برتقالي","🟠"],["pink","وردي","🌸"],["brown","بني","🟤"],["purple","بنفسجي","🟣"]]},{"id":"w1-2","title":"Numbers","ar":"الأعداد من 1 إلى 10","mode":"start","items":[["one","واحد","1️⃣"],["two","اثنان","2️⃣"],["three","ثلاثة","3️⃣"],["four","أربعة","4️⃣"],["five","خمسة","5️⃣"],["six","ستة","6️⃣"],["seven","سبعة","7️⃣"],["eight","ثمانية","8️⃣"],["nine","تسعة","9️⃣"],["ten","عشرة","🔟"]]},{"id":"w1-3","title":"Family","ar":"العائلة","mode":"start","items":[["mother","أم","👩"],["father","أب","👨"],["brother","أخ","👦"],["sister","أخت","👧"],["baby","طفل رضيع","👶"],["grandmother","جدّة","👵"],["grandfather","جدّ","👴"],["uncle","عمّ أو خال","🧔"],["aunt","عمّة أو خالة","👩‍🦰"],["friend","صديق","🤝"]]},{"id":"w1-4","title":"Animals","ar":"الحيوانات","mode":"start","items":[["cat","قطة","🐱"],["dog","كلب","🐶"],["bird","طائر","🐦"],["fish","سمكة","🐟"],["horse","حصان","🐴"],["cow","بقرة","🐄"],["sheep","خروف","🐑"],["camel","جمل","🐪"],["rabbit","أرنب","🐰"],["elephant","فيل","🐘"]]},{"id":"w1-5","title":"Food and drink","ar":"الطعام والشراب","mode":"start","items":[["bread","خبز","🍞"],["milk","حليب","🥛"],["water","ماء","💧"],["rice","أرز","🍚"],["egg","بيضة","🥚"],["apple","تفاحة","🍎"],["banana","موزة","🍌"],["cheese","جبن","🧀"],["chicken","دجاج","🍗"],["tea","شاي","🍵"]]},{"id":"w1-6","title":"Body","ar":"أجزاء الجسم","mode":"start","items":[["eye","عين","👁️"],["ear","أذن","👂"],["nose","أنف","👃"],["mouth","فم","👄"],["hand","يد","✋"],["foot","قدم","🦶"],["leg","ساق","🦵"],["arm","ذراع","💪"],["tooth","سنّ","🦷"],["hair","شعر","💇"]]},{"id":"w1-7","title":"School","ar":"المدرسة","mode":"start","items":[["book","كتاب","📖"],["pen","قلم حبر","🖊️"],["pencil","قلم رصاص","✏️"],["bag","حقيبة","🎒"],["chair","كرسي","🪑"],["teacher","معلّم","🧑‍🏫"],["school","مدرسة","🏫"],["paper","ورقة","📄"],["ruler","مسطرة","📏"],["clock","ساعة حائط","🕐"]]},{"id":"w1-8","title":"Home","ar":"البيت","mode":"start","items":[["house","بيت","🏠"],["door","باب","🚪"],["window","نافذة","🪟"],["bed","سرير","🛏️"],["table","طاولة",""],["kitchen","مطبخ","🍳"],["bathroom","حمّام","🛁"],["key","مفتاح","🔑"],["lamp","مصباح","💡"],["sofa","أريكة","🛋️"]]},{"id":"w1-9","title":"Clothes","ar":"الملابس","mode":"start","items":[["shirt","قميص","👕"],["pants","بنطلون","👖"],["shoes","حذاء","👟"],["cap","قبعة رياضية","🧢"],["dress","فستان","👗"],["coat","معطف","🧥"],["socks","جوارب","🧦"],["glasses","نظّارة","👓"],["watch","ساعة يد","⌚"],["scarf","وشاح","🧣"]]},{"id":"w1-10","title":"Actions","ar":"الأفعال","mode":"start","items":[["run","يركض","🏃"],["walk","يمشي","🚶"],["eat","يأكل","🍽️"],["drink","يشرب","🥤"],["sleep","ينام","😴"],["read","يقرأ","📖"],["write","يكتب","✍️"],["play","يلعب","⚽"],["sing","يغنّي","🎤"],["swim","يسبح","🏊"]]},{"id":"w1-11","title":"Describing words","ar":"كلمات الوصف","mode":"start","items":[["big","كبير",""],["small","صغير",""],["hot","حار أو ساخن","🔥"],["cold","بارد","🥶"],["fast","سريع","🐇"],["slow","بطيء","🐢"],["happy","سعيد","😀"],["sad","حزين","😢"],["new","جديد","✨"],["old","قديم","📜"]]},{"id":"w1-12","title":"Nature and travel","ar":"الطبيعة والمواصلات","mode":"start","items":[["sun","شمس","☀️"],["moon","قمر","🌙"],["star","نجمة","⭐"],["sea","بحر","🌊"],["tree","شجرة","🌳"],["flower","زهرة","🌸"],["mountain","جبل","⛰️"],["rain","مطر","🌧️"],["car","سيارة","🚗"],["bus","حافلة","🚌"]]}]},{"id":"p2","cefr":"2W","name":"عبارات من كلمتين","desc":"اقرأ واسمع وركّب عبارات قصيرة من كلمتين","grp":"g2","cls":"lv2","kind":"drill","itemPl":"عبارات","sets":[{"id":"p2-1","title":"Adjective and noun","ar":"صفة واسم","mode":"start","items":[["red car","سيارة حمراء","🚗"],["big house","بيت كبير","🏠"],["small cat","قطة صغيرة","🐱"],["hot tea","شاي ساخن","🍵"],["cold water","ماء بارد","🧊"],["new book","كتاب جديد","📖"],["old man","رجل عجوز","👴"],["happy girl","فتاة سعيدة","😀"]]},{"id":"p2-2","title":"Who does what","ar":"من يفعل ماذا","mode":"start","items":[["I run","أنا أركض","🏃"],["You read","أنت تقرأ","📖"],["He eats","هو يأكل","🍽️"],["She sings","هي تغنّي","🎤"],["We play","نحن نلعب","⚽"],["They swim","هم يسبحون","🏊"],["Birds fly","الطيور تطير","🐦"],["Dogs bark","الكلاب تنبح","🐶"]]},{"id":"p2-3","title":"Short commands","ar":"أوامر قصيرة","mode":"start","items":[["Sit down","اجلس","🪑"],["Stand up","قف","🧍"],["Look here","انظر هنا","👀"],["Listen carefully","استمع جيدًا","👂"],["Wash hands","اغسل يديك","🧼"],["Brush teeth","نظّف أسنانك","🪥"],["Open books","افتح الكتب","📖"],["Close doors","أغلق الأبواب","🚪"]]},{"id":"p2-4","title":"Greetings","ar":"التحيات","mode":"start","items":[["Good morning","صباح الخير","🌅"],["Good night","تصبح على خير","🌙"],["Thank you","شكرًا لك","🙏"],["Excuse me","لو سمحت","🙋"],["Welcome back","أهلًا بعودتك","👋"],["Good luck","حظًا سعيدًا","🍀"],["See you","أراك لاحقًا","👋"],["Well done","أحسنت","👏"]]},{"id":"p2-5","title":"My, your, his, her","ar":"ضمائر الملكية","mode":"start","items":[["my mother","أمي","👩"],["your book","كتابك","📖"],["his bag","حقيبته","🎒"],["her pen","قلمها","🖊️"],["our school","مدرستنا","🏫"],["their house","بيتهم","🏠"],["my friend","صديقي","🤝"],["your name","اسمك","📛"]]},{"id":"p2-6","title":"Numbers and things","ar":"الأعداد والأشياء","mode":"start","items":[["two apples","تفاحتان","🍎"],["three cats","ثلاث قطط","🐱"],["four books","أربعة كتب","📚"],["five birds","خمسة طيور","🐦"],["six eggs","ست بيضات","🥚"],["seven days","سبعة أيام","📅"],["ten fingers","عشرة أصابع","🖐️"],["one moon","قمر واحد","🌙"]]}]},{"id":"p3","cefr":"3W","name":"عبارات من ثلاث كلمات","desc":"جمل قصيرة جدًا من ثلاث كلمات","grp":"g2","cls":"lv2","kind":"drill","itemPl":"عبارات","sets":[{"id":"p3-1","title":"I am...","ar":"أنا...","mode":"start","items":[["I am happy","أنا سعيد","😀"],["I am tired","أنا متعب","😴"],["I am hungry","أنا جائع","🍽️"],["I am fine","أنا بخير","👍"],["I am ten","عمري عشر سنوات","🔟"],["I am here","أنا هنا","📍"],["I am ready","أنا مستعد","✅"],["I am sorry","أنا آسف","🙏"]]},{"id":"p3-2","title":"He, she, it, we, they","ar":"هو وهي وهم","mode":"start","items":[["He is tall","هو طويل","📏"],["She is kind","هي لطيفة","💛"],["It is red","إنه أحمر","🔴"],["It is hot","إنه حار","🔥"],["We are friends","نحن أصدقاء","🤝"],["They are happy","هم سعداء","😀"],["You are right","أنت محق","✅"],["This is mine","هذا لي","👈"]]},{"id":"p3-3","title":"Likes and actions","ar":"أحب وأفعل","mode":"start","items":[["I like apples","أحب التفاح","🍎"],["She drinks milk","هي تشرب الحليب","🥛"],["He reads books","هو يقرأ الكتب","📚"],["We eat rice","نحن نأكل الأرز","🍚"],["They play football","هم يلعبون كرة القدم","⚽"],["Dogs eat meat","الكلاب تأكل اللحم","🥩"],["Birds eat seeds","الطيور تأكل الحبوب","🌾"],["Cats drink milk","القطط تشرب الحليب","🐱"]]},{"id":"p3-4","title":"Questions","ar":"أسئلة قصيرة","mode":"start","items":[["What is this?","ما هذا؟","❓"],["Where is Mom?","أين أمي؟","👩"],["Who are you?","من أنت؟","🧑"],["How are you?","كيف حالك؟","🙂"],["Is it hot?","هل هو حار؟","🔥"],["Can you swim?","هل تستطيع السباحة؟","🏊"],["Are you ready?","هل أنت مستعد؟","✅"],["Do you know?","هل تعرف؟","🤔"]]},{"id":"p3-5","title":"Where?","ar":"أين؟","mode":"start","items":[["on the table","على الطاولة",""],["in the bag","في الحقيبة","🎒"],["under the bed","تحت السرير","🛏️"],["at the door","عند الباب","🚪"],["to the school","إلى المدرسة","🏫"],["with my friend","مع صديقي","🤝"],["near the sea","قرب البحر","🌊"],["behind the tree","خلف الشجرة","🌳"]]},{"id":"p3-6","title":"My day","ar":"يومي","mode":"start","items":[["I wake up","أستيقظ","⏰"],["I eat breakfast","أتناول الفطور","🍳"],["I brush teeth","أنظّف أسناني","🪥"],["I go home","أذهب إلى البيت","🏠"],["I read books","أقرأ الكتب","📚"],["I watch TV","أشاهد التلفاز","📺"],["I do homework","أحلّ واجبي","✏️"],["I sleep early","أنام مبكرًا","😴"]]}]},{"id":"p4","cefr":"4W","name":"جمل من أربع كلمات","desc":"جمل قصيرة مكتملة من أربع كلمات","grp":"g2","cls":"lv2","kind":"drill","itemPl":"جمل","sets":[{"id":"p4-1","title":"I have...","ar":"عندي...","mode":"start","items":[["I have a cat","عندي قطة","🐱"],["I have a pen","عندي قلم","🖊️"],["I have two brothers","عندي أخوان","👦"],["She has a bag","عندها حقيبة","🎒"],["He has a car","عنده سيارة","🚗"],["We have a house","عندنا بيت","🏠"],["They have a dog","عندهم كلب","🐶"],["You have a book","عندك كتاب","📖"]]},{"id":"p4-2","title":"There is, there are","ar":"يوجد","mode":"start","items":[["There is a bird","يوجد طائر","🐦"],["There are two cats","يوجد قطتان","🐱"],["There is a lamp","يوجد مصباح","💡"],["There are five pens","يوجد خمسة أقلام","🖊️"],["There is a window","توجد نافذة","🪟"],["There is some milk","يوجد بعض الحليب","🥛"],["There are many stars","توجد نجوم كثيرة","⭐"],["There is a key","يوجد مفتاح","🔑"]]},{"id":"p4-3","title":"What I like","ar":"ما أحب","mode":"start","items":[["I like red apples","أحب التفاح الأحمر","🍎"],["She likes cold water","هي تحب الماء البارد","🧊"],["He likes hot tea","هو يحب الشاي الساخن","🍵"],["We love our school","نحب مدرستنا","🏫"],["They like blue cars","هم يحبون السيارات الزرقاء","🚙"],["I love my mother","أحب أمي","💗"],["He likes big dogs","هو يحب الكلاب الكبيرة","🐕"],["You like sweet tea","أنت تحب الشاي الحلو","☕"]]},{"id":"p4-4","title":"Describing things","ar":"وصف الأشياء","mode":"start","items":[["My bag is blue","حقيبتي زرقاء","🎒"],["My brother is tall","أخي طويل","📏"],["The sun is hot","الشمس حارة","☀️"],["The sea is blue","البحر أزرق","🌊"],["Our house is big","بيتنا كبير","🏠"],["The cat is small","القطة صغيرة","🐱"],["The water is cold","الماء بارد","🧊"],["Her dress is pink","فستانها وردي","👗"]]},{"id":"p4-5","title":"Questions","ar":"أسئلة","mode":"start","items":[["What is your name?","ما اسمك؟","📛"],["How old are you?","كم عمرك؟","🎂"],["Where do you live?","أين تسكن؟","🏠"],["Do you like tea?","هل تحب الشاي؟","🍵"],["Can you help me?","هل تستطيع مساعدتي؟","🆘"],["Is this your pen?","هل هذا قلمك؟","🖊️"],["Are you a student?","هل أنت طالب؟","🧑‍🎓"],["Where is the school?","أين المدرسة؟","🏫"]]},{"id":"p4-6","title":"Daily actions","ar":"أفعال يومية","mode":"start","items":[["He goes to work","هو يذهب إلى العمل","💼"],["She goes to school","هي تذهب إلى المدرسة","🏫"],["We go to bed","نذهب إلى النوم","🛏️"],["They walk to school","هم يمشون إلى المدرسة","🚶"],["Fish swim in water","الأسماك تسبح في الماء","🐟"],["Cows eat green grass","الأبقار تأكل العشب الأخضر","🐄"],["I wash my hands","أغسل يديّ","🧼"],["We eat at home","نأكل في البيت","🏠"]]}]},{"id":"p5","cefr":"5W","name":"جمل من خمس إلى سبع كلمات","desc":"جمل أطول تقترب من لغة النصوص","grp":"g2","cls":"lv2","kind":"drill","itemPl":"جمل","sets":[{"id":"p5-1","title":"About me","ar":"عن نفسي","mode":"start","items":[["I am ten years old.","عمري عشر سنوات."],["I live in a house.","أسكن في بيت."],["I go to a big school.","أذهب إلى مدرسة كبيرة."],["I have two small brothers.","عندي أخوان صغيران."],["My father is a teacher.","أبي معلّم."],["My mother cooks very good food.","أمي تطبخ طعامًا لذيذًا جدًا."],["I like to play football.","أحب لعب كرة القدم."],["My best friend is Omar.","أعزّ أصدقائي هو عمر."]]},{"id":"p5-2","title":"At school","ar":"في المدرسة","mode":"start","items":[["The teacher opens the door.","المعلّم يفتح الباب."],["We read a story today.","نقرأ قصة اليوم."],["I write with a blue pen.","أكتب بقلم أزرق."],["The students sit in class.","يجلس الطلاب في الصف."],["Please open your books now.","من فضلكم افتحوا كتبكم الآن."],["Do not run in class.","لا تركض في الصف."],["The bell rings at noon.","يرنّ الجرس عند الظهر."],["I like English and math.","أحب الإنجليزية والرياضيات."]]},{"id":"p5-3","title":"Food","ar":"الطعام","mode":"start","items":[["I eat bread every morning.","آكل الخبز كل صباح."],["She drinks a glass of milk.","هي تشرب كأسًا من الحليب."],["We have rice for lunch.","نتناول الأرز على الغداء."],["The apples are red and sweet.","التفاح أحمر وحلو."],["He does not like fish.","هو لا يحب السمك."],["Do you want some tea?","هل تريد بعض الشاي؟"],["My mother makes a big cake.","أمي تصنع كعكة كبيرة."],["The soup is too hot.","الشوربة ساخنة جدًا."]]},{"id":"p5-4","title":"Weather and places","ar":"الطقس والأماكن","mode":"start","items":[["It is a sunny day today.","اليوم يوم مشمس."],["The sky is full of clouds.","السماء مليئة بالغيوم."],["It rains a lot in winter.","تمطر كثيرًا في الشتاء."],["We go to the beach in summer.","نذهب إلى الشاطئ في الصيف."],["The park is near my house.","الحديقة قريبة من بيتي."],["The market is open every day.","السوق مفتوح كل يوم."],["The bus stops in front of school.","تقف الحافلة أمام المدرسة."],["There is a big tree outside.","توجد شجرة كبيرة في الخارج."]]},{"id":"p5-5","title":"Daily routine","ar":"الروتين اليومي","mode":"start","items":[["I wake up at six o’clock.","أستيقظ في الساعة السادسة."],["He brushes his teeth every day.","هو ينظّف أسنانه كل يوم."],["We eat dinner at eight.","نتناول العشاء في الثامنة."],["She walks to school with her friend.","هي تمشي إلى المدرسة مع صديقتها."],["They play in the garden after school.","هم يلعبون في الحديقة بعد المدرسة."],["I do my homework in the evening.","أحلّ واجبي في المساء."],["My brother goes to bed early.","أخي ينام مبكرًا."],["Our family watches TV at night.","عائلتنا تشاهد التلفاز في الليل."]]},{"id":"p5-6","title":"Polite English","ar":"عبارات مهذّبة","mode":"start","items":[["Can I have some water, please?","هل أستطيع أن أحصل على بعض الماء من فضلك؟"],["Could you open the door, please?","هل يمكنك فتح الباب من فضلك؟"],["Thank you for your help.","شكرًا لمساعدتك."],["I am sorry, I am late.","آسف، لقد تأخرت."],["Excuse me, where is the library?","لو سمحت، أين المكتبة؟"],["Nice to meet you, Sara.","سررت بلقائك يا سارة."],["What time does the class start?","متى يبدأ الدرس؟"],["How much is this book?","بكم هذا الكتاب؟"]]}]},{"id":"m6","cefr":"MINI","name":"نصوص قصيرة جدًا","desc":"من ثلاث إلى خمس جمل قصيرة مع أسئلة سهلة","grp":"g3","cls":"lv3","kind":"text","passages":[{"id":"m6-1","title":"Tom’s Dog","ar":"كلب توم","text":"Tom has a dog. The dog is brown. Its name is Max. Max likes to run in the park. Tom loves Max.","words":[["dog","","noun","كلب"],["brown","","adj","بني"],["name","","noun","اسم"],["run","","verb","يركض"],["park","","noun","حديقة عامة"],["love","loves","verb","يحب"]],"qs":[["Who has a dog?",["Max","Tom","Sara"],1],["What color is the dog?",["Brown","Black","White"],0],["What is the dog’s name?",["Tom","Tim","Max"],2],["Where does Max like to run?",["At school","In the park","In the house"],1]]},{"id":"m6-2","title":"At the Park","ar":"في الحديقة","text":"It is a sunny day. Sara and Lina are at the park. They play on the swings. Then they eat ice cream. They are very happy.","words":[["sunny","","adj","مشمس"],["park","","noun","حديقة عامة"],["play","","verb","يلعب"],["swing","swings","noun","أرجوحة"],["eat","","verb","يأكل"],["happy","","adj","سعيد"]],"qs":[["What is the weather like?",["Sunny","Rainy","Cold"],0],["Where are Sara and Lina?",["At school","At home","At the park"],2],["What do they play on?",["A bus","The swings","A bike"],1],["What do they eat?",["Ice cream","Bread","Rice"],0]]},{"id":"m6-3","title":"My Lunch","ar":"غدائي","text":"I am hungry. It is lunch time. I have a sandwich and an apple. I drink orange juice. The food is nice.","words":[["hungry","","adj","جائع"],["lunch","","noun","وجبة الغداء"],["sandwich","","noun","شطيرة"],["apple","","noun","تفاحة"],["juice","","noun","عصير"],["nice","","adj","لذيذ / جميل"]],"qs":[["How does the writer feel?",["Sleepy","Angry","Hungry"],2],["What does the writer have to eat?",["Rice and fish","A sandwich and an apple","Eggs and bread"],1],["What does the writer drink?",["Orange juice","Milk","Water"],0],["How is the food?",["Cold","Bad","Nice"],2]]},{"id":"m6-4","title":"Our Class","ar":"صفّنا","text":"There are twenty students in our class. Our teacher is Mr. Ahmad. He is kind. We read, write and draw. I love my class.","words":[["student","students","noun","طالب"],["class","","noun","صف / حصة"],["teacher","","noun","معلّم"],["kind","","adj","لطيف"],["draw","","verb","يرسم"],["write","","verb","يكتب"]],"qs":[["How many students are in the class?",["Ten","Twenty","Thirty"],1],["Who is the teacher?",["Mr. Ahmad","Mr. Omar","Mrs. Huda"],0],["What is the teacher like?",["Angry","Tired","Kind"],2],["What do the students do?",["Swim and run","Read, write and draw","Cook and sing"],1]]},{"id":"m6-5","title":"The Bus Ride","ar":"رحلة الحافلة","text":"The bus comes at seven. I sit next to my friend Omar. We look out of the window. We see cars and trees. Then the bus stops at school.","words":[["bus","","noun","حافلة"],["sit","","verb","يجلس"],["next","","adj","بجانب / التالي"],["window","","noun","نافذة"],["tree","trees","noun","شجرة"],["stop","stops","verb","يتوقف"]],"qs":[["What time does the bus come?",["At seven","At six","At eight"],0],["Who sits next to the writer?",["Ali","Khaled","Omar"],2],["What do they see out of the window?",["Birds and fish","Cars and trees","Mountains and sea"],1],["Where does the bus stop?",["At school","At the park","At the market"],0]]},{"id":"m6-6","title":"The Blue Bag","ar":"الحقيبة الزرقاء","text":"Lina has a new bag. It is blue. There are two books and a pen in the bag. She puts the bag on her chair. She is ready for school.","words":[["new","","adj","جديد"],["blue","","adj","أزرق"],["book","books","noun","كتاب"],["pen","","noun","قلم"],["chair","","noun","كرسي"],["ready","","adj","جاهز"]],"qs":[["What color is Lina’s bag?",["Red","Green","Blue"],2],["What is in the bag?",["A cat and a ball","Two books and a pen","Food and water"],1],["Where does Lina put the bag?",["On her chair","On the bed","Under the table"],0],["How is Lina?",["Late for school","Sick","Ready for school"],2]]}]},{"id":"a1","cefr":"A1","name":"نصوص مبتدئة","desc":"جمل قصيرة وكلمات من الحياة اليومية","passages":[{"id":"a1-1","title":"My Family","ar":"عائلتي","text":"My name is Sara. I am ten years old. I live in a small house with my family. My father is a doctor. My mother is a teacher. I have one brother. His name is Omar. We have a cat. The cat is white. I love my family.","words":[["family","","noun","عائلة"],["house","","noun","منزل"],["doctor","","noun","طبيب"],["teacher","","noun","معلّم"],["brother","","noun","أخ"],["cat","","noun","قطة"],["white","","adj","أبيض"],["small","","adj","صغير"],["live","","verb","يسكن / يعيش"]],"qs":[["How old is Sara?",["Eight","Ten","Twelve"],1],["What is Sara’s father?",["A teacher","A driver","A doctor"],2],["How many brothers does Sara have?",["One","Two","None"],0],["What color is the cat?",["Black","Brown","White"],2]]},{"id":"a1-2","title":"A Day at School","ar":"يوم في المدرسة","text":"Ali wakes up at six o’clock. He eats breakfast and goes to school by bus. School starts at eight. He studies English and math. At noon, he eats lunch with his friends. After school, he plays football in the park. At night, he does his homework and goes to bed.","words":[["breakfast","","noun","وجبة الفطور"],["bus","","noun","حافلة"],["math","","noun","الرياضيات"],["lunch","","noun","وجبة الغداء"],["friend","friends","noun","صديق"],["park","","noun","حديقة عامة"],["homework","","noun","الواجب المنزلي"],["football","","noun","كرة القدم"]],"qs":[["How does Ali go to school?",["By car","On foot","By bus"],2],["When does school start?",["At six","At eight","At noon"],1],["Who does Ali eat lunch with?",["His friends","His brother","His teacher"],0],["Where does Ali play football?",["At school","In the park","At home"],1]]},{"id":"a1-3","title":"At the Market","ar":"في السوق","text":"Today is Friday. Mona goes to the market with her mother. They buy apples, bread, and milk. The apples are red and sweet. The bread is fresh. Mona asks, “How much is the milk?” The man says, “Two riyals.” Mona pays and says, “Thank you!” They go home with two bags.","words":[["market","","noun","سوق"],["buy","","verb","يشتري"],["apple","apples","noun","تفاحة"],["bread","","noun","خبز"],["milk","","noun","حليب"],["fresh","","adj","طازج"],["sweet","","adj","حلو"],["pay","pays","verb","يدفع"],["bag","bags","noun","حقيبة / كيس"]],"qs":[["Who goes to the market with Mona?",["Her father","Her friend","Her mother"],2],["What color are the apples?",["Red","Green","Yellow"],0],["How much is the milk?",["One riyal","Two riyals","Five riyals"],1],["How many bags do they take home?",["One","Three","Two"],2]]},{"id":"a1-4","title":"My Room","ar":"غرفتي","text":"This is my room. It is not big, but it is nice. There is a bed next to the window. There is a desk and a chair in front of the bed. On the desk, there are some books and a lamp. I do my homework here. The walls are blue. I like my room very much.","words":[["room","","noun","غرفة"],["bed","","noun","سرير"],["window","","noun","نافذة"],["desk","","noun","مكتب"],["chair","","noun","كرسي"],["book","books","noun","كتاب"],["lamp","","noun","مصباح"],["wall","walls","noun","جدار / حائط"]],"qs":[["What is next to the window?",["The desk","The bed","The chair"],1],["What is on the desk?",["Books and a lamp","Food and milk","A cat and a bag"],0],["What does the writer do at the desk?",["Watches TV","Eats dinner","Homework"],2],["What color are the walls?",["Green","Blue","White"],1]]},{"id":"a1-5","title":"My Pet Bird","ar":"عصفوري الأليف","text":"I have a pet bird. Its name is Tweety. Tweety is small and yellow. It lives in a cage near the door. Every morning, I give it water and seeds. Tweety sings a happy song. In the afternoon, it sleeps. My little sister likes the bird too. She says, “Tweety is my best friend.”","words":[["pet","","noun","حيوان أليف"],["bird","","noun","طائر / عصفور"],["yellow","","adj","أصفر"],["cage","","noun","قفص"],["door","","noun","باب"],["seed","seeds","noun","بذرة / حبّة"],["sing","sings","verb","يغنّي"],["song","","noun","أغنية"]],"qs":[["What is the bird’s name?",["Tweety","Tommy","Toto"],0],["What color is the bird?",["Green","Blue","Yellow"],2],["Where is the cage?",["Under the bed","Near the door","In the kitchen"],1],["What does the writer give the bird every morning?",["Water and seeds","Fruit and bread","Milk and sugar"],0]]},{"id":"a1-6","title":"The Weather Today","ar":"طقس اليوم","text":"Today is a sunny day. The sky is blue and there are no clouds. It is hot, so I wear a T-shirt and shorts. My friends and I go to the garden. We play with a ball and drink cold juice. Tomorrow it will be rainy, so we will stay at home.","words":[["sky","","noun","السماء"],["cloud","clouds","noun","غيمة / سحابة"],["hot","","adj","حارّ"],["shorts","","noun","شورت / بنطال قصير"],["garden","","noun","حديقة المنزل"],["ball","","noun","كرة"],["cold","","adj","بارد"],["juice","","noun","عصير"]],"qs":[["What is the weather like today?",["Rainy","Cold","Sunny"],2],["What does the writer wear?",["A coat","A T-shirt and shorts","A hat and gloves"],1],["Where do the friends play?",["In the garden","At school","On the bus"],0],["What will the weather be like tomorrow?",["Hot","Windy","Rainy"],2]]},{"id":"a1-7","title":"In the Kitchen","ar":"في المطبخ","text":"Mom is in the kitchen. She is cooking dinner. She cuts the tomatoes and the onions. Then she puts rice and chicken in a big pot. The smell is wonderful! My sister sets the table. She puts a plate, a spoon and a cup for each person. I help too. I carry the water to the table. We are ready to eat.","words":[["kitchen","","noun","مطبخ"],["cook","cooking","verb","يطبخ"],["tomato","tomatoes","noun","طماطم"],["rice","","noun","أرزّ"],["chicken","","noun","دجاج"],["plate","","noun","صحن"],["spoon","","noun","ملعقة"],["cup","","noun","كوب / فنجان"]],"qs":[["What is Mom doing?",["Washing clothes","Cooking dinner","Cleaning the house"],1],["What does she put in the pot?",["Rice and chicken","Fish and bread","Eggs and milk"],0],["Who sets the table?",["The writer","The father","The sister"],2],["What does the writer carry to the table?",["The plates","The water","The rice"],1]]},{"id":"a1-8","title":"My Best Friend","ar":"صديقي المفضّل","text":"My best friend is Khaled. He is eleven years old. He is tall and strong. He has short black hair and brown eyes. Khaled is very funny. He tells jokes and makes everyone laugh. He is also kind. He shares his sandwich with me when I am hungry. We study at the same school and sit at the same desk.","words":[["tall","","adj","طويل"],["strong","","adj","قوي"],["hair","","noun","شعر"],["eye","eyes","noun","عين"],["funny","","adj","مضحك / ظريف"],["joke","jokes","noun","نكتة"],["kind","","adj","لطيف / طيّب"],["hungry","","adj","جائع"]],"qs":[["How old is Khaled?",["Eleven","Ten","Twelve"],0],["What does Khaled look like?",["Short with long hair","Small with brown hair","Tall and strong with short black hair"],2],["Why does everyone laugh?",["He sings songs","He tells jokes","He falls down"],1],["What does Khaled do when the writer is hungry?",["He shares his sandwich","He buys a drink","He calls the teacher"],0]]},{"id":"a1-9","title":"A Visit to the Zoo","ar":"زيارة إلى حديقة الحيوان","text":"On Saturday, our class goes to the zoo. First, we see the lions. They are big and brave. Then we see the monkeys. They jump from tree to tree. The elephants are very large, and they drink a lot of water. My favorite animal is the giraffe because it is so tall. We take many photos. At the end of the day, we buy ice cream and go back to school by bus.","words":[["zoo","","noun","حديقة الحيوان"],["lion","lions","noun","أسد"],["brave","","adj","شجاع"],["monkey","monkeys","noun","قرد"],["tree","","noun","شجرة"],["elephant","elephants","noun","فيل"],["giraffe","","noun","زرافة"],["photo","photos","noun","صورة فوتوغرافية"]],"qs":[["When does the class go to the zoo?",["On Friday","On Sunday","On Saturday"],2],["What do the monkeys do?",["They sleep all day","They jump from tree to tree","They drink water"],1],["Which animal is the writer’s favorite?",["The giraffe","The lion","The elephant"],0],["How do they go back to school?",["On foot","By car","By bus"],2]]},{"id":"a1-10","title":"Getting Ready for Bed","ar":"الاستعداد للنوم","text":"It is nine o’clock at night. I am very tired. First, I take a shower and brush my teeth. Then I put on my pajamas. My mother reads me a short story. After the story, she turns off the light and says, “Good night, my son.” I close my eyes and fall asleep quickly. Tomorrow is a new day.","words":[["shower","","noun","دُش / استحمام"],["brush","","verb","ينظّف بالفرشاة"],["tooth","teeth","noun","سنّ / أسنان"],["pajamas","","noun","بيجاما"],["story","","noun","قصة / حكاية"],["light","","noun","ضوء / نور"],["close","","verb","يغلق"],["asleep","","adj","نائم"]],"qs":[["What time is it?",["Eight o’clock","Nine o’clock","Ten o’clock"],1],["What does the writer do first?",["Takes a shower and brushes his teeth","Reads a story","Puts on pajamas"],0],["Who reads the story?",["His father","His brother","His mother"],2],["What does the mother do after the story?",["Gives him a toy","Turns off the light","Makes tea"],1]]}],"grp":"g3","cls":"lv3","kind":"text"},{"id":"a2","cefr":"A2","name":"نصوص أساسية","desc":"نصوص أطول وأفعال في الماضي وتفاصيل أكثر","passages":[{"id":"a2-1","title":"A Trip to the Sea","ar":"رحلة إلى البحر","text":"Last weekend, my family went to the sea. We left early in the morning because the road was long. When we arrived, the weather was warm and sunny. My little sister built a sandcastle, and my brother swam in the water. I collected beautiful shells on the beach. At lunch, we ate fish and rice near the water. We came home late in the evening. I was tired, but I was very happy.","words":[["weekend","","noun","عطلة نهاية الأسبوع"],["arrive","arrived","verb","يصل"],["weather","","noun","الطقس"],["build","built","verb","يبني"],["swim","swam","verb","يسبح"],["collect","collected","verb","يجمع"],["shell","shells","noun","صدفة"],["beach","","noun","شاطئ"],["tired","","adj","متعب"]],"qs":[["Why did the family leave early in the morning?",["The road was long","They were hungry","The sea was closing"],0],["What was the weather like?",["Cold and rainy","Warm and sunny","Windy and dark"],1],["What did the writer collect on the beach?",["Fish","Stones","Shells"],2],["How did the writer feel at the end of the day?",["Sad and angry","Tired but happy","Bored"],1]]},{"id":"a2-2","title":"My New Neighbor","ar":"جاري الجديد","text":"A new family moved into the house next to ours last month. The neighbor, Mr. Khaled, is a friendly man who works at a bank. He has two sons. At first, I felt shy, so I did not speak to them. Then one day, Mr. Khaled invited us to dinner. His wife cooked a delicious meal. After dinner, the boys showed me their games. Now we are good friends, and we often visit each other.","words":[["neighbor","","noun","جار"],["move","moved","verb","ينتقل للسكن"],["friendly","","adj","ودود"],["shy","","adj","خجول"],["invite","invited","verb","يدعو"],["delicious","","adj","لذيذ"],["meal","","noun","وجبة"],["often","","adv","غالبًا"],["visit","","verb","يزور"]],"qs":[["When did the new family move in?",["Last week","Last month","Last year"],1],["Where does Mr. Khaled work?",["At a school","At a hospital","At a bank"],2],["Why didn’t the writer speak to the new family at first?",["The writer felt shy","The writer was busy","The writer was angry"],0],["What happened after dinner?",["They watched a film","The boys showed their games","Everyone went home"],1]]},{"id":"a2-3","title":"Healthy Habits","ar":"عادات صحية","text":"Doctors say that healthy habits help us live longer. First, we should eat more vegetables and fruit, and drink enough water every day. Second, we need to sleep for at least eight hours. Third, exercise is important. You can walk, ride a bike, or play a sport for thirty minutes a day. Finally, try not to eat too much sugar. Small changes can make a big difference.","words":[["healthy","","adj","صحي"],["habit","habits","noun","عادة"],["vegetable","vegetables","noun","خضار"],["enough","","adj","كافٍ / بما يكفي"],["exercise","","noun","تمرين رياضي"],["important","","adj","مهم"],["sugar","","noun","سكر"],["difference","","noun","فرق"],["change","changes","noun","تغيير"]],"qs":[["What do healthy habits help us do?",["Sleep less","Live longer","Work faster"],1],["How many hours of sleep do we need, at least?",["Six","Ten","Eight"],2],["How long should we exercise each day?",["Thirty minutes","Two hours","Ten minutes"],0],["What should we try not to eat too much of?",["Fruit","Sugar","Rice"],1]]},{"id":"a2-4","title":"Buying a Birthday Gift","ar":"شراء هدية عيد ميلاد","text":"Next Friday is my best friend’s birthday, so I went shopping yesterday to find a present. The first shop was crowded and the prices were too high. In the second shop, I saw a beautiful watch, but it was expensive. Finally, I found a nice football in a sports store. It was cheap, and the shopkeeper wrapped it for free. I paid, thanked him, and went home. I hope my friend will like it.","words":[["birthday","","noun","عيد ميلاد"],["present","","noun","هدية"],["crowded","","adj","مزدحم"],["price","prices","noun","سعر"],["expensive","","adj","غالٍ"],["cheap","","adj","رخيص"],["shopkeeper","","noun","صاحب المتجر / البائع"],["wrap","wrapped","verb","يغلّف"],["finally","","adv","أخيرًا"]],"qs":[["Why did the writer go shopping?",["To find a birthday present","To buy food","To sell a watch"],0],["What was wrong with the first shop?",["It was closed","It had no football","It was crowded and the prices were high"],2],["What did the writer buy?",["A watch","A football","A bag"],1],["What did the shopkeeper do for free?",["Wrapped the gift","Delivered it home","Gave a discount card"],0]]},{"id":"a2-5","title":"A Rainy Day","ar":"يوم ممطر","text":"It rained all day on Saturday, so we could not go outside. At first, I felt bored. Then my brother had an idea: we built a fort from blankets and pillows in the living room. We took a flashlight and some snacks inside and read comic books. Later, our mother joined us and told funny stories from her childhood. We laughed a lot. In the end, it was one of the best days of the holidays.","words":[["bored","","adj","ضجِر / مَلول"],["idea","","noun","فكرة"],["blanket","blankets","noun","بطّانية"],["pillow","pillows","noun","وسادة"],["flashlight","","noun","مصباح يدوي"],["snack","snacks","noun","وجبة خفيفة"],["childhood","","noun","الطفولة"],["join","joined","verb","ينضمّ إلى"],["holiday","holidays","noun","عطلة / إجازة"]],"qs":[["Why couldn’t they go outside?",["They were ill","They had homework","It rained all day"],2],["What did they build?",["A boat","A fort from blankets and pillows","A tall tower"],1],["What did their mother do?",["She joined them and told funny stories","She cooked a big dinner","She watched television"],0],["How was the day in the end?",["Boring","Very sad","One of the best days of the holidays"],2]]},{"id":"a2-6","title":"At the Doctor’s","ar":"عند الطبيب","text":"Last week, I had a bad cough and a sore throat, so my mother took me to the clinic. We waited for twenty minutes. The doctor checked my temperature and listened to my chest. She said, “It is only a cold, but you must rest.” She gave me some medicine and told me to drink warm drinks. I stayed at home for three days. Now I feel much better, and I am back at school.","words":[["cough","","noun","سعال"],["throat","","noun","حلق"],["clinic","","noun","عيادة"],["temperature","","noun","درجة الحرارة"],["medicine","","noun","دواء"],["rest","","verb","يرتاح"],["check","checked","verb","يفحص"],["wait","waited","verb","ينتظر"],["stay","stayed","verb","يبقى"]],"qs":[["What was wrong with the writer?",["A broken arm","A cough and a sore throat","A headache and a fever"],1],["How long did they wait at the clinic?",["Twenty minutes","Ten minutes","One hour"],0],["What did the doctor say?",["The writer needed an operation","The writer should go to school","It was only a cold and the writer must rest"],2],["How long did the writer stay at home?",["One day","Three days","Five days"],1]]},{"id":"a2-7","title":"The School Trip","ar":"الرحلة المدرسية","text":"Our class went on a trip to the National Museum. We left school at eight o’clock in two big buses. Our guide was a young woman called Miss Huda. She showed us old coins, ancient pots and a huge model of a camel caravan. I was surprised to learn that people used these coins more than a thousand years ago. After the tour, we had a picnic in the garden outside. On the way back, everybody was quiet because we were so sleepy.","words":[["museum","","noun","متحف"],["guide","","noun","مرشد"],["coin","coins","noun","عملة معدنية"],["ancient","","adj","قديم جدًا / أثري"],["model","","noun","نموذج / مجسّم"],["surprised","","adj","متفاجئ"],["tour","","noun","جولة"],["picnic","","noun","نزهة"],["sleepy","","adj","نعسان"]],"qs":[["Where did the class go?",["To the National Museum","To the zoo","To a farm"],0],["Who was the guide?",["An old man","The class teacher","A young woman called Miss Huda"],2],["What surprised the writer?",["The museum was free","The coins were more than a thousand years old","The bus was late"],1],["Why was everybody quiet on the way back?",["They were sleepy","They were angry","They were hungry"],0]]},{"id":"a2-8","title":"Saving Money","ar":"ادّخار المال","text":"Saleh wants to buy a new bicycle, but it costs three hundred riyals. His father gave him an idea: “Save a little every week.” Saleh started putting twenty riyals in a small box each Sunday. He also stopped buying sweets after school. After fifteen weeks, he had enough money. When he went to the shop, the seller offered him a discount, so he paid only two hundred and seventy riyals. Saleh learned that patience and planning can help you reach your dream.","words":[["bicycle","","noun","دراجة هوائية"],["cost","costs","verb","يكلّف"],["save","","verb","يدّخر"],["discount","","noun","خصم"],["seller","","noun","بائع"],["offer","offered","verb","يعرض"],["patience","","noun","الصبر"],["planning","","noun","التخطيط"],["dream","","noun","حلم"]],"qs":[["How much does the bicycle cost?",["Two hundred riyals","Fifteen riyals","Three hundred riyals"],2],["How much did Saleh save each week?",["Ten riyals","Twenty riyals","Fifty riyals"],1],["How much did Saleh finally pay?",["Two hundred and seventy riyals","Three hundred riyals","Two hundred riyals"],0],["What did Saleh learn?",["Shops always give discounts","Bicycles are too expensive","Patience and planning can help reach a dream"],2]]},{"id":"a2-9","title":"Wild Animals of Arabia","ar":"حيوانات برّية في الجزيرة العربية","text":"The Arabian Peninsula is home to many amazing animals. The Arabian oryx, a white antelope with long straight horns, can live in the desert for long periods without drinking water. Camels store fat in their humps, which gives them energy when food is scarce. At night, small foxes come out to hunt insects and mice. In the mountains, you can sometimes see rare leopards. Sadly, some of these animals are in danger because people hunt them and destroy their homes.","words":[["amazing","","adj","مدهش"],["horn","horns","noun","قرن"],["desert","","noun","صحراء"],["energy","","noun","طاقة"],["insect","insects","noun","حشرة"],["mountain","mountains","noun","جبل"],["rare","","adj","نادر"],["danger","","noun","خطر"],["destroy","","verb","يدمّر"]],"qs":[["How can the Arabian oryx live in the desert?",["It eats only insects","It can go a long time without drinking water","It lives underground"],1],["What do camels store in their humps?",["Fat","Water","Sand"],0],["What do small foxes hunt at night?",["Birds and fish","Camels","Insects and mice"],2],["Why are some animals in danger?",["There are too many predators","People hunt them and destroy their homes","The weather is too cold"],1]]},{"id":"a2-10","title":"Moving to a New City","ar":"الانتقال إلى مدينة جديدة","text":"When I was twelve, my family moved from a small village to a big city because my father found a better job. At first, everything felt strange. The streets were noisy, the buildings were tall, and I did not know anybody. On my first day at the new school, a boy named Faisal offered to show me around. He introduced me to his friends, and soon I felt more comfortable. Although I still miss my grandparents and the quiet village life, I have learned to enjoy the city and its many opportunities.","words":[["village","","noun","قرية"],["strange","","adj","غريب"],["noisy","","adj","صاخب"],["building","buildings","noun","مبنى"],["introduce","introduced","verb","يعرّف / يقدّم"],["comfortable","","adj","مرتاح"],["miss","","verb","يشتاق إلى"],["opportunity","opportunities","noun","فرصة"],["quiet","","adj","هادئ"]],"qs":[["Why did the family move to the city?",["The father found a better job","The school was closed","They wanted a bigger house"],0],["How did the writer feel at first?",["Everything felt easy","Very proud","Everything felt strange"],2],["Who helped the writer on the first day at school?",["The teacher","A boy named Faisal","The father"],1],["What does the writer still miss?",["The grandparents and the quiet village life","The noisy streets","The old school"],0]]}],"grp":"g3","cls":"lv3","kind":"text"},{"id":"b1","cefr":"B1","name":"نصوص متوسطة","desc":"قصص وموضوعات عامة بروابط وتراكيب أغنى","passages":[{"id":"b1-1","title":"The Lost Wallet","ar":"المحفظة المفقودة","text":"Yesterday, while Nasser was walking home from work, he noticed a brown wallet lying on the pavement. He picked it up and looked inside. There was some money, a bank card, and an identity card with the owner’s name and address. Nasser could have kept the money, but he decided to return it. He walked to the address, which was only ten minutes away, and knocked on the door. An elderly woman opened it. When she saw her wallet, she was extremely grateful and tried to give him a reward. Nasser refused politely. “I only did what anyone should do,” he said.","words":[["notice","noticed","verb","يلاحظ"],["pavement","","noun","الرصيف"],["owner","","noun","المالك"],["decide","decided","verb","يقرّر"],["return","","verb","يُعيد / يُرجع"],["elderly","","adj","مُسِنّ"],["grateful","","adj","ممتنّ"],["reward","","noun","مكافأة"],["refuse","refused","verb","يرفض"]],"qs":[["Where did Nasser find the wallet?",["In a shop","On the pavement","On a bus"],1],["How did Nasser find the owner?",["He asked the police","He called a friend","He used the address on the identity card"],2],["How did the owner react?",["She was very grateful","She was angry","She did not care"],0],["Why did Nasser refuse the reward?",["He was in a hurry","He felt returning it was simply the right thing to do","He wanted more money"],1]]},{"id":"b1-2","title":"Learning a New Language","ar":"تعلّم لغة جديدة","text":"Learning a new language is not easy, but it is rewarding. Many people give up because they expect quick results. In fact, progress usually happens slowly, and mistakes are a natural part of the process. Experts recommend practising a little every day instead of studying for many hours once a week. Reading short stories, listening to songs and speaking with native speakers can all improve your vocabulary and confidence. Moreover, learners who set clear goals are more likely to continue. So, instead of worrying about perfection, enjoy the journey and celebrate each small success.","words":[["rewarding","","adj","مُجزٍ / مُرضٍ"],["expect","","verb","يتوقّع"],["progress","","noun","تقدّم"],["mistake","mistakes","noun","خطأ"],["expert","experts","noun","خبير"],["recommend","","verb","يوصي / ينصح"],["confidence","","noun","ثقة"],["goal","goals","noun","هدف"],["success","","noun","نجاح"]],"qs":[["Why do many people give up?",["They expect quick results","The language is too old","They have no teacher"],0],["What do experts recommend?",["Studying for hours once a week","Practising a little every day","Learning only grammar"],1],["What can improve vocabulary and confidence?",["Only writing","Watching silent videos","Reading, listening and speaking"],2],["What advice does the writer give at the end?",["Stop when it gets hard","Enjoy the journey and celebrate small successes","Worry about perfection"],1]]},{"id":"b1-3","title":"Saving Water","ar":"توفير المياه","text":"Water is one of our most valuable resources, yet millions of people around the world do not have enough clean water. In dry countries, such as those in the desert regions, every drop counts. Fortunately, there are simple ways to reduce waste at home. For example, you can turn off the tap while brushing your teeth, fix leaking pipes quickly, and take shorter showers. Farmers can also help by using modern irrigation systems that deliver water directly to the roots of plants. If everyone makes a small effort, we can protect this precious resource for future generations.","words":[["valuable","","adj","ذو قيمة","val"],["resource","resources","noun","مورد"],["reduce","","verb","يقلّل"],["waste","","noun","هدر"],["leak","leaking","verb","يتسرّب"],["irrigation","","noun","الريّ"],["effort","","noun","جهد"],["precious","","adj","نفيس / غالٍ","val"],["generation","generations","noun","جيل"]],"qs":[["What problem does the text mention?",["Water is too cheap","There are too many lakes","Millions of people lack clean water"],2],["Which is an example of reducing waste at home?",["Turning off the tap while brushing teeth","Washing the car every day","Filling a swimming pool"],0],["What do modern irrigation systems do?",["Make rain","Deliver water directly to plant roots","Clean the sea"],1],["What is the main message of the text?",["Deserts are growing fast","Farmers use too much water","Small efforts can protect water for the future"],2]]},{"id":"b1-4","title":"A Day in the Life of a Pilot","ar":"يوم في حياة طيّار","text":"Captain Hamad has been a pilot for fifteen years, and he still loves his job. His day starts at four in the morning, when he checks the weather forecast and the flight plan. Before take-off, the crew inspects the aircraft carefully, because safety is always the first priority. During the flight, Hamad communicates with air traffic control and keeps the passengers informed about the journey. The most demanding moments are take-off and landing, which require full concentration. Although the long hours are tiring, he says that watching the sunrise from the sky makes everything worthwhile.","words":[["forecast","","noun","نشرة التوقعات"],["crew","","noun","الطاقم"],["inspect","inspects","verb","يفحص بدقّة"],["priority","","noun","أولوية"],["passenger","passengers","noun","راكب"],["communicate","communicates","verb","يتواصل"],["demanding","","adj","شاقّ / يتطلّب جهدًا"],["landing","","noun","الهبوط"],["worthwhile","","adj","يستحقّ العناء"]],"qs":[["How long has Hamad been a pilot?",["Five years","Fifty years","Fifteen years"],2],["Why does the crew inspect the aircraft?",["Because the weather is bad","Because safety is the first priority","Because the passengers ask them to"],1],["Which moments are the most demanding?",["Take-off and landing","The meals","The flight in the sky"],0],["What makes everything worthwhile for Hamad?",["The high salary","The short working hours","Watching the sunrise from the sky"],2]]},{"id":"b1-5","title":"Recycling at School","ar":"إعادة التدوير في المدرسة","text":"Last year, the students of our school decided to start a recycling programme. First, they placed colourful bins in the playground: blue for paper, yellow for plastic and green for glass. Then they organised a campaign to explain why recycling matters. Within three months, the school had reduced its rubbish by almost forty per cent. The money earned from selling the recycled paper was used to buy new books for the library. The headteacher praised the pupils and said that their initiative proved that young people can make a real difference.","words":[["recycle","recycling,recycled","verb","يعيد التدوير"],["programme","","noun","برنامج"],["bin","bins","noun","سلّة نفايات"],["campaign","","noun","حملة"],["rubbish","","noun","نفايات"],["initiative","","noun","مبادرة"],["praise","praised","verb","يمدح / يثني على"],["pupil","pupils","noun","تلميذ"],["organise","organised","verb","ينظّم"]],"qs":[["What color was the bin for glass?",["Blue","Green","Yellow"],1],["How much did the school reduce its rubbish?",["By almost forty per cent","By ten per cent","By ninety per cent"],0],["What was the money used for?",["New desks","A school trip","New books for the library"],2],["What did the headteacher say the initiative proved?",["Recycling is too expensive","Young people can make a real difference","Schools need more bins"],1]]},{"id":"b1-6","title":"The Importance of Sleep","ar":"أهمية النوم","text":"Many teenagers believe that sleeping less is a sign of hard work, but scientists strongly disagree. During sleep, the brain stores new information and repairs the body. Students who sleep fewer than seven hours often struggle to focus and make more mistakes in exams. Lack of sleep can also affect mood, making people irritable and anxious. To improve their sleep, experts advise going to bed at the same time every night, avoiding screens an hour before bedtime and keeping the bedroom dark and quiet. These simple habits may seem boring, but they can change both health and performance.","words":[["scientist","scientists","noun","عالِم"],["disagree","","verb","يخالف / لا يوافق"],["brain","","noun","الدماغ"],["repair","repairs","verb","يُصلح / يرمّم"],["struggle","","verb","يجد صعوبة / يكافح"],["mood","","noun","المزاج"],["anxious","","adj","قلق"],["advise","","verb","ينصح"],["performance","","noun","الأداء"]],"qs":[["What do many teenagers believe?",["Sleeping less shows hard work","Sleeping more makes them ill","Screens help them sleep"],0],["What does the brain do during sleep?",["It stops working","It forgets old lessons","It stores new information and repairs the body"],2],["What happens to students who sleep fewer than seven hours?",["They get higher marks","They often struggle to focus and make more mistakes","They grow faster"],1],["Which is one piece of advice for better sleep?",["Avoid screens an hour before bedtime","Keep the bedroom bright","Eat a big meal before bed"],0]]},{"id":"b1-7","title":"The Traveller Ibn Battuta","ar":"الرحّالة ابن بطوطة","text":"Ibn Battuta was born in Tangier, Morocco, in 1304. At the age of twenty-one, he left his home to perform the pilgrimage to Mecca, but he did not return for almost thirty years. During his journeys, he travelled through North Africa, the Middle East, India, China and parts of Europe, covering around seventy-five thousand miles. Wherever he went, he met scholars, rulers and merchants, and he kept careful notes about the customs and food of each place. Later, he dictated his memories to a writer, and the book became one of the most important travel accounts in history.","words":[["pilgrimage","","noun","الحجّ / رحلة حجّ"],["journey","journeys","noun","رحلة"],["cover","covering","verb","يقطع (مسافة)"],["scholar","scholars","noun","عالِم"],["ruler","rulers","noun","حاكم"],["merchant","merchants","noun","تاجر"],["custom","customs","noun","عادة / تقليد"],["dictate","dictated","verb","يُملي"],["memory","memories","noun","ذكرى"]],"qs":[["Why did Ibn Battuta first leave home?",["To study medicine","To work as a merchant","To perform the pilgrimage to Mecca"],2],["How long was he away?",["Three years","Almost thirty years","Almost a hundred years"],1],["What did he record in his notes?",["The customs and food of each place","Prices of goods only","Names of ships"],0],["How did his book come to exist?",["He found it in a library","His son wrote it","He dictated his memories to a writer"],2]]},{"id":"b1-8","title":"Online Shopping","ar":"التسوّق عبر الإنترنت","text":"Online shopping has become extremely popular because it is convenient: you can compare prices, read reviews and order almost anything without leaving your sofa. However, there are some risks. Photographs can be misleading, and the product that arrives may be different from the one you expected. Moreover, delivery can be delayed, especially during busy seasons such as Ramadan or the sales at the end of the year. Wise customers therefore check the seller’s ratings, read the return policy carefully and never share their password with anyone. A few minutes of caution can save a lot of money and trouble.","words":[["convenient","","adj","مريح / عملي"],["compare","","verb","يقارن"],["review","reviews","noun","تقييم / مراجعة"],["risk","risks","noun","خطر / مخاطرة"],["misleading","","adj","مضلِّل"],["delivery","","noun","التوصيل"],["delay","delayed","verb","يؤخّر / يتأخّر"],["policy","","noun","سياسة / شروط"],["caution","","noun","الحذر"]],"qs":[["Why is online shopping popular?",["It is always cheaper","It is convenient","It is only for rich people"],1],["What risk is mentioned about photographs?",["They can be misleading","They can be too small","They are always old"],0],["When can delivery be delayed?",["On Fridays only","In the summer only","During busy seasons"],2],["What should wise customers never do?",["Check seller ratings","Share their password with anyone","Read the return policy"],1]]},{"id":"b1-9","title":"Volunteering","ar":"العمل التطوّعي","text":"Every Saturday, a group of teenagers in our neighbourhood visits an elderly care home. They play board games, read newspapers aloud and simply listen to the residents’ stories. At first, some of the teenagers felt nervous, but they soon realised that the older people were delighted to have company. One volunteer, Layla, says that the experience has changed her attitude: she used to think that old people were boring, but now she values their wisdom. The care home manager believes that such visits benefit everyone, because loneliness can seriously affect health.","words":[["neighbourhood","","noun","حيّ سكني"],["resident","residents","noun","نزيل / ساكن"],["nervous","","adj","متوتّر"],["realise","realised","verb","يدرك"],["delighted","","adj","مسرور جدًا"],["attitude","","noun","موقف / نظرة"],["wisdom","","noun","الحكمة"],["benefit","","verb","يفيد"],["loneliness","","noun","الوحدة"]],"qs":[["What do the teenagers do at the care home?",["They play games, read aloud and listen","They cook meals","They clean the rooms"],0],["How did some teenagers feel at first?",["Angry","Sleepy","Nervous"],2],["How did Layla’s attitude change?",["She decided to stop volunteering","She now values older people’s wisdom","She became afraid of old people"],1],["What does the manager believe about loneliness?",["It can seriously affect health","It is good for students","It never happens in care homes"],0]]},{"id":"b1-10","title":"The Story of Coffee","ar":"قصة القهوة","text":"According to a popular legend, coffee was discovered in Ethiopia more than a thousand years ago by a goat herder named Kaldi. He noticed that his goats became unusually energetic after eating the red berries of a certain bush. Curious, he tried the berries himself and felt the same excitement. Whether or not the story is true, historians agree that coffee was first grown on a large scale in Yemen, and from the port of Mocha it spread across the Arab world and later to Europe. Today, it is one of the most traded products on Earth, enjoyed by millions of people every morning.","words":[["legend","","noun","أسطورة"],["discover","discovered","verb","يكتشف"],["energetic","","adj","نشيط"],["berry","berries","noun","ثمرة التوت / حبّة"],["curious","","adj","فضولي"],["historian","historians","noun","مؤرّخ"],["spread","","verb","ينتشر"],["trade","traded","verb","يتاجر بـ"],["excitement","","noun","حماس"]],"qs":[["According to the legend, who discovered coffee?",["A king in Yemen","A merchant from Mocha","A goat herder named Kaldi"],2],["What did the goats do after eating the berries?",["They fell asleep","They became unusually energetic","They ran away"],1],["Where was coffee first grown on a large scale?",["In Yemen","In Europe","In China"],0],["Which port helped spread coffee?",["Tangier","Mecca","Mocha"],2]]}],"grp":"g4","cls":"lv4","kind":"text"},{"id":"b2","cefr":"B2","name":"نصوص متقدمة","desc":"موضوعات فكرية ومفردات أكاديمية وجمل معقدة","passages":[{"id":"b2-1","title":"Attention in the Digital Age","ar":"الانتباه في العصر الرقمي","text":"Smartphones have transformed the way we communicate, work and learn, but they have also raised serious concerns about our ability to concentrate. Researchers have observed that people check their devices dozens of times a day, often without any specific purpose. Each notification interrupts our thoughts, and it can take several minutes to return to the original task.\nSome psychologists argue that this constant distraction weakens our capacity for deep thinking, while others believe the effect has been exaggerated. What is clear is that technology is not inherently harmful; the problem lies in how we use it. By setting boundaries, such as switching off notifications during study sessions, individuals can regain control and make their time online far more productive.","words":[["transform","transformed","verb","يحوّل"],["concern","concerns","noun","قلق / مخاوف"],["concentrate","","verb","يركّز"],["observe","observed","verb","يرصد / يراقب"],["interrupt","interrupts","verb","يقاطع"],["distraction","","noun","تشتّت الانتباه"],["capacity","","noun","قدرة"],["exaggerate","exaggerated","verb","يبالغ"],["boundary","boundaries","noun","حدود / ضوابط"],["productive","","adj","مُنتِج"]],"qs":[["What serious concern do smartphones raise?",["Their high price","Our ability to concentrate","Their short battery life"],1],["What can happen after each notification?",["It may take minutes to return to the task","The phone switches off","We forget our passwords"],0],["What do some experts believe about the effect of distraction?",["It only affects children","It is completely harmless","It has been exaggerated"],2],["According to the writer, where does the problem lie?",["In technology itself","In how we use technology","In a lack of new devices"],1]]},{"id":"b2-2","title":"Urban Farming","ar":"الزراعة الحضرية","text":"As cities continue to expand, the distance between farmland and consumers keeps growing, which increases transport costs and pollution. In response, a number of innovative projects have emerged that bring agriculture into urban spaces. Vertical farms, for instance, grow vegetables in stacked layers inside buildings, using artificial light and far less water than traditional fields.\nRooftop gardens provide fresh herbs for local restaurants, while community plots allow residents to cultivate their own food. Critics point out that these methods require considerable energy and cannot yet replace large-scale farming. Nevertheless, supporters maintain that, combined with other strategies, urban agriculture could improve food security and strengthen the bond between people and what they eat.","words":[["expand","","verb","يتوسّع"],["consumer","consumers","noun","مستهلك"],["innovative","","adj","مبتكر"],["emerge","emerged","verb","يظهر / يبرز"],["agriculture","","noun","الزراعة"],["artificial","","adj","اصطناعي"],["cultivate","","verb","يزرع"],["considerable","","adj","كبير / ملحوظ"],["maintain","","verb","يؤكّد / يتمسّك برأيه"],["strategy","strategies","noun","استراتيجية"]],"qs":[["What problem does the first sentence describe?",["Cities are getting smaller","Farmers earn too much","Farmland is far from consumers, raising costs and pollution"],2],["How do vertical farms grow vegetables?",["In stacked layers inside buildings","In underground tunnels","On floating islands"],0],["What do critics say about these methods?",["They are too cheap","They need a lot of energy and cannot replace large farms","They produce no vegetables"],1],["What could urban agriculture do, according to supporters?",["Remove all farmland","Raise transport costs","Improve food security"],2]]},{"id":"b2-3","title":"The Value of Failure","ar":"قيمة الفشل","text":"In many cultures, failure is regarded as something to be ashamed of, yet history shows that it is often the foundation of achievement. Thomas Edison reportedly tested thousands of materials before developing a practical light bulb, and he described each unsuccessful attempt as a step towards the solution.\nModern psychologists use the term “growth mindset” to describe the belief that abilities can be developed through effort and persistence. People with this outlook tend to view setbacks as opportunities to learn rather than as proof of inadequacy. Of course, this does not mean that failure is pleasant; disappointment is a natural reaction. However, those who analyse their mistakes honestly and adapt their approach are far more likely to succeed in the long run.","words":[["regard","regarded","verb","يعتبر"],["foundation","","noun","أساس"],["achievement","","noun","إنجاز"],["attempt","","noun","محاولة"],["persistence","","noun","المثابرة"],["outlook","","noun","نظرة / منظور"],["setback","setbacks","noun","انتكاسة / عقبة"],["disappointment","","noun","خيبة أمل"],["analyse","","verb","يحلّل"],["adapt","","verb","يتكيّف"]],"qs":[["What does history show about failure?",["It is often the foundation of achievement","It can always be avoided","It never teaches anything"],0],["How did Edison describe each unsuccessful attempt?",["As proof he should stop","As a step towards the solution","As a waste of time"],1],["What does “growth mindset” mean?",["A plan for growing plants","The belief that talent is fixed","The belief that abilities can be developed through effort"],2],["What is true of people who analyse their mistakes honestly?",["They never feel disappointed","They are more likely to succeed in the long run","They avoid new challenges"],1]]},{"id":"b2-4","title":"The Rise of Renewable Energy","ar":"صعود الطاقة المتجدّدة","text":"For more than a century, fossil fuels have powered the global economy, yet their environmental cost has become impossible to ignore. Burning coal, oil and gas releases carbon dioxide, which traps heat in the atmosphere and contributes to climate change. As a result, many governments are investing heavily in renewable sources such as wind, solar and hydroelectric power.\nTechnological advances have made solar panels dramatically cheaper over the past decade, and in some regions electricity from the sun is now less expensive than electricity from coal. Nevertheless, critics warn that the transition will not be effortless: energy storage remains a challenge, and communities that depend on traditional industries may face unemployment unless they are supported.","words":[["fossil","","adj","أحفوري"],["release","releases","verb","يُطلق"],["atmosphere","","noun","الغلاف الجوي"],["contribute","contributes","verb","يُسهم"],["renewable","","adj","متجدّد"],["invest","investing","verb","يستثمر"],["dramatically","","adv","بشكل كبير"],["transition","","noun","انتقال / تحوّل"],["storage","","noun","التخزين"],["unemployment","","noun","البطالة"]],"qs":[["What happens when coal, oil and gas are burned?",["They produce only clean air","They release carbon dioxide that traps heat","They create wind"],1],["What has made solar panels cheaper?",["Technological advances","Government bans","Rising oil prices"],0],["In some regions, how does solar electricity compare with coal?",["It is more expensive","It is the same price","It is less expensive"],2],["What challenges do critics mention?",["Too many wind turbines","Energy storage and unemployment in traditional industries","A lack of sunlight everywhere"],1]]},{"id":"b2-5","title":"Social Media and Teenagers","ar":"وسائل التواصل والمراهقون","text":"Social media platforms offer teenagers unprecedented opportunities to express themselves and stay connected with friends across the world. However, researchers have identified several worrying trends. Constant exposure to carefully edited photographs can create unrealistic standards of beauty and success, leading some young people to compare themselves unfavourably with others. In addition, the pressure to receive likes and comments may undermine confidence.\nExperts emphasise that the platforms are not inherently dangerous; rather, the risks depend on how much time is spent online and what kind of content is consumed. Parents are therefore advised to discuss these issues openly instead of simply banning devices, which often leads to secrecy.","words":[["unprecedented","","adj","غير مسبوق"],["express","","verb","يعبّر عن"],["exposure","","noun","التعرّض"],["unrealistic","","adj","غير واقعي"],["standard","standards","noun","معيار"],["pressure","","noun","ضغط"],["undermine","","verb","يقوّض / يُضعف"],["emphasise","","verb","يشدّد على"],["content","","noun","المحتوى"],["ban","banning","verb","يحظر"]],"qs":[["What opportunity do social media platforms offer?",["To express themselves and stay connected worldwide","To avoid homework","To earn money easily"],0],["What can edited photographs create?",["Better friendships","Greater confidence","Unrealistic standards of beauty and success"],2],["What do experts say about the risks?",["They are the same for everyone","They depend on time spent online and the content consumed","They only affect adults"],1],["What do experts advise parents to do instead of banning devices?",["Discuss the issues openly","Hide the devices","Ignore the problem"],0]]},{"id":"b2-6","title":"Hegra: A City in the Rock","ar":"الحِجر: مدينة في الصخر","text":"Hegra, also known as Mada’in Salih, lies in the north-west of Saudi Arabia near the oasis of AlUla. Around two thousand years ago, it was a prosperous trading centre of the Nabataeans, the same civilisation that carved the famous city of Petra in Jordan. Caravans carrying incense and spices stopped here to rest, pay taxes and exchange goods.\nThe most striking features of the site are more than a hundred monumental tombs cut directly into sandstone cliffs, many of them decorated with elaborate carvings and inscriptions that identify the families who owned them. In 2008, Hegra became the first site in Saudi Arabia to be inscribed on UNESCO’s World Heritage List, in recognition of its exceptional preservation.","words":[["prosperous","","adj","مزدهر"],["civilisation","","noun","حضارة"],["carve","carved","verb","ينحت"],["incense","","noun","بخور"],["exchange","","verb","يتبادل"],["striking","","adj","لافت للنظر"],["monumental","","adj","ضخم / عظيم"],["elaborate","","adj","متقن الصنع / مزخرف"],["inscription","inscriptions","noun","نقش"],["preservation","","noun","الحفظ / الصون"]],"qs":[["What was Hegra around two thousand years ago?",["A small fishing village","A military fort","A prosperous trading centre"],2],["What did caravans do there?",["Built the tombs","Rested, paid taxes and exchanged goods","Grew crops"],1],["What do the inscriptions on the tombs identify?",["The families who owned them","The kings of Jordan","The dates of construction"],0],["What happened in 2008?",["Hegra was discovered","Hegra was closed to visitors","Hegra became Saudi Arabia’s first UNESCO World Heritage site"],2]]},{"id":"b2-7","title":"Artificial Intelligence and Jobs","ar":"الذكاء الاصطناعي والوظائف","text":"Few technologies have provoked as much debate as artificial intelligence. Optimists argue that automation will relieve people of routine and repetitive tasks, allowing them to focus on creative and interpersonal work. Pessimists, on the other hand, fear that entire categories of jobs may disappear faster than the workforce can adapt.\nHistory offers some reassurance: the arrival of the printing press and the steam engine destroyed certain occupations but ultimately generated many more. Yet the speed of current change is unusual, which is why economists stress lifelong learning. Rather than competing with machines, workers are encouraged to develop skills that complement them, such as critical thinking, empathy and the ability to collaborate.","words":[["provoke","provoked","verb","يثير"],["optimist","optimists","noun","متفائل"],["automation","","noun","الأتمتة / التشغيل الآلي"],["routine","","adj","روتيني"],["repetitive","","adj","متكرّر"],["workforce","","noun","القوى العاملة"],["reassurance","","noun","طمأنة"],["occupation","occupations","noun","مهنة"],["complement","","verb","يُكمّل"],["collaborate","","verb","يتعاون"]],"qs":[["What do optimists argue about automation?",["It will end all work","It will relieve people of routine tasks","It will make education unnecessary"],1],["What do pessimists fear?",["Jobs may disappear faster than the workforce can adapt","Machines will become cheaper","Workers will become lazy"],0],["What does history offer?",["Proof that nothing changes","A complete solution","Some reassurance"],2],["What skills should workers develop?",["Only technical programming","Skills that complement machines, such as critical thinking and empathy","Speed at repetitive tasks"],1]]},{"id":"b2-8","title":"Coral Reefs Under Threat","ar":"الشعاب المرجانية تحت التهديد","text":"Coral reefs cover less than one per cent of the ocean floor, yet they support roughly a quarter of all marine species, which is why scientists often call them the rainforests of the sea. The Red Sea, on Saudi Arabia’s western coast, contains reefs that are unusually resilient to rising temperatures, and researchers believe they may hold clues for protecting corals elsewhere.\nNevertheless, reefs worldwide face multiple threats, including pollution, overfishing and warming seas, which cause corals to expel the algae that give them colour and nourishment, a process known as bleaching. Conservationists are therefore working to restore damaged areas, while governments are creating protected zones where fishing is strictly limited.","words":[["marine","","adj","بحري"],["species","","noun","أنواع الكائنات"],["resilient","","adj","قادر على التحمّل / مرِن"],["threat","threats","noun","تهديد"],["overfishing","","noun","الصيد الجائر"],["expel","","verb","يطرد / يلفظ"],["algae","","noun","الطحالب"],["bleaching","","noun","الابيضاض"],["conservationist","conservationists","noun","من دعاة حماية البيئة"],["restore","","verb","يعيد / يرمّم"]],"qs":[["What percentage of the ocean floor do coral reefs cover?",["Less than one per cent","About a quarter","More than half"],0],["Why are some Red Sea reefs important to researchers?",["They are the largest in the world","They are free of pollution","They are resilient to rising temperatures and may hold clues"],2],["What is bleaching?",["Corals growing too quickly","Corals expelling the algae that give them colour and nourishment","Corals turning into rock"],1],["What are governments doing?",["Creating protected zones where fishing is limited","Banning all boats","Moving the corals"],0]]},{"id":"b2-9","title":"Why Explore Space?","ar":"لماذا نستكشف الفضاء؟","text":"Critics often question whether space exploration is worth its enormous cost when so many problems remain unsolved on Earth. Supporters respond that the investment has produced a surprising range of benefits, from satellite communications and weather forecasting to medical imaging and water purification systems. Moreover, the challenge of keeping astronauts alive in hostile environments has driven remarkable innovation in materials, robotics and recycling.\nBeyond practical gains, there is the intangible value of curiosity: humanity has always pushed beyond its horizons, and the knowledge gained about our planet’s fragility, seen from orbit, has strengthened environmental awareness. The debate, therefore, is less about whether to explore than about how to balance priorities responsibly.","words":[["exploration","","noun","الاستكشاف"],["enormous","","adj","هائل"],["satellite","","noun","قمر صناعي"],["purification","","noun","التنقية"],["hostile","","adj","قاسٍ / معادٍ"],["robotics","","noun","علم الروبوتات"],["intangible","","adj","غير ملموس"],["curiosity","","noun","الفضول"],["fragility","","noun","الهشاشة"],["orbit","","noun","المدار"]],"qs":[["What do critics question?",["Whether satellites work","Whether astronauts are brave","Whether space exploration is worth its enormous cost"],2],["Which benefit is mentioned?",["Cheaper food","Medical imaging and weather forecasting","Faster cars"],1],["What has the view from orbit strengthened?",["Environmental awareness","Military power","Interest in sport"],0],["What is the debate mostly about?",["Whether Earth is round","Which country goes first","How to balance priorities responsibly"],2]]},{"id":"b2-10","title":"Why Languages Disappear","ar":"لماذا تختفي اللغات؟","text":"Linguists estimate that approximately seven thousand languages are spoken in the world today, yet a considerable number of them have fewer than a thousand speakers. When young people abandon a minority language in favour of a dominant one, perhaps because it offers better economic prospects, the language can vanish within a generation or two.\nThe consequences extend beyond communication: each language embodies unique knowledge about nature, history and humour that cannot be perfectly translated. Fortunately, revitalisation projects, such as immersion schools and digital dictionaries, have helped some endangered tongues recover. Experts insist, however, that no policy can succeed unless the community itself takes pride in its heritage.","words":[["linguist","linguists","noun","لغوي"],["minority","","noun","أقلية"],["abandon","","verb","يتخلّى عن"],["dominant","","adj","مهيمن / سائد"],["prospect","prospects","noun","آفاق / فرص"],["vanish","","verb","يختفي"],["embody","embodies","verb","يجسّد"],["revitalisation","","noun","الإحياء"],["endangered","","adj","مهدّد بالانقراض"],["heritage","","noun","التراث"]],"qs":[["How many languages are spoken today, according to linguists?",["About seventy","About seven thousand","About seven hundred"],1],["Why might young people abandon a minority language?",["A dominant language may offer better economic prospects","They dislike grammar","It is illegal"],0],["What does each language embody?",["Only a list of words","New technology","Unique knowledge that cannot be perfectly translated"],2],["What do experts insist on?",["Governments should ban English","The community must take pride in its heritage","Schools should stop teaching languages"],1]]}],"grp":"g4","cls":"lv4","kind":"text"},{"id":"c1","cefr":"C1","name":"نصوص عليا","desc":"نصوص فكرية طويلة بمفردات متقدمة وأسلوب أكاديمي","grp":"g4","cls":"lv4","kind":"text","passages":[{"id":"c1-1","title":"Genetic Engineering and Ethics","ar":"الهندسة الوراثية والأخلاق","text":"Advances in genetic engineering have opened possibilities that, only a generation ago, belonged to science fiction. Techniques such as gene editing allow scientists to correct mutations responsible for inherited diseases, offering hope to families who previously faced inevitable suffering. Yet the same tools raise profound ethical questions. If it becomes possible to select traits such as height or intelligence, who will decide which characteristics are desirable, and who will have access to the technology?\nCritics warn that unregulated experimentation could deepen existing inequalities, creating a society in which only the wealthy can afford biological advantages. Proponents counter that rigorous oversight, transparent public debate and international cooperation can mitigate such risks without stifling beneficial research. The challenge, therefore, lies in striking a balance between innovation and responsibility.","words":[["inevitable","","adj","حتمي لا مفرّ منه"],["profound","","adj","عميق"],["desirable","","adj","مرغوب فيه"],["unregulated","","adj","غير خاضع للتنظيم"],["inequality","inequalities","noun","تفاوت / عدم مساواة"],["proponent","proponents","noun","مؤيّد"],["rigorous","","adj","صارم / دقيق"],["oversight","","noun","رقابة / إشراف"],["mitigate","","verb","يخفّف من"],["stifle","stifling","verb","يخنق / يعيق"]],"qs":[["What has gene editing made possible?",["Choosing every person’s career","Correcting mutations responsible for inherited diseases","Ending all medical research"],1],["What concern do critics raise?",["Unregulated experimentation could deepen inequalities","Scientists will stop working","The technology is too slow"],0],["What do proponents say can reduce the risks?",["Banning every experiment","Keeping the research secret","Rigorous oversight, public debate and cooperation"],2],["What is the main challenge, according to the text?",["Finding enough scientists","Balancing innovation and responsibility","Making the tools cheaper"],1]]},{"id":"c1-2","title":"Cities and Identity","ar":"المدن والهوية","text":"Rapid urbanisation has transformed not only the skylines of cities but also the sense of belonging of those who inhabit them. In traditional neighbourhoods, generations of families shared streets, dialects and customs, which fostered a collective memory that was passed on almost unconsciously. By contrast, the modern metropolis tends to be anonymous: residents may live side by side for years without exchanging a word.\nSome sociologists therefore lament the erosion of community bonds, whereas others emphasise that cities also offer unprecedented freedom, allowing individuals to reinvent themselves away from the expectations of their upbringing. Urban planners increasingly recognise that preserving historic districts and creating shared public spaces can reconcile these opposing tendencies, ensuring that development does not come at the expense of cultural continuity.","words":[["urbanisation","","noun","التمدّن / التوسّع العمراني"],["inhabit","","verb","يسكن"],["foster","fostered","verb","يعزّز / ينمّي"],["collective","","adj","جماعي"],["anonymous","","adj","مجهول الهوية"],["lament","","verb","يأسف على"],["erosion","","noun","تآكل"],["unprecedented","","adj","غير مسبوق"],["reconcile","","verb","يوفّق بين"],["continuity","","noun","الاستمرارية"]],"qs":[["What did traditional neighbourhoods foster?",["A collective memory passed on almost unconsciously","Rapid urbanisation","A feeling of loneliness"],0],["How is the modern metropolis described?",["Always friendly","Completely empty","Often anonymous"],2],["What do other sociologists emphasise?",["Cities should be smaller","Cities offer freedom to reinvent oneself","Families must never move"],1],["What can urban planners do?",["Preserve historic districts and create shared public spaces","Remove old buildings","Stop all development"],0]]},{"id":"c1-3","title":"The Psychology of Persuasion","ar":"سيكولوجية الإقناع","text":"Persuasion is rarely a matter of logic alone. Psychologists have shown that people are swayed by subtle cues: we tend to trust those who appear confident, to follow what the majority appears to do, and to value anything described as scarce. Advertisers exploit these tendencies deliberately, presenting products as limited editions or citing the number of satisfied customers.\nAwareness, however, is a powerful antidote. Individuals who understand how persuasion operates are better equipped to scrutinise claims instead of accepting them at face value. Researchers suggest a simple habit: pause before deciding, and ask what the speaker stands to gain. This brief moment of reflection can reveal hidden motives and protect us from decisions we may later regret.","words":[["persuasion","","noun","الإقناع"],["sway","swayed","verb","يؤثّر في / يستميل"],["subtle","","adj","خفي / دقيق"],["cue","cues","noun","إشارة / مؤشّر"],["scarce","","adj","نادر / شحيح"],["exploit","","verb","يستغلّ"],["deliberately","","adv","عمدًا"],["antidote","","noun","ترياق / علاج مضاد"],["scrutinise","","verb","يدقّق في"],["motive","motives","noun","دافع"]],"qs":[["Is persuasion mainly a matter of logic?",["Yes, only logic matters","It has nothing to do with people","No, it is rarely a matter of logic alone"],2],["How do advertisers exploit people’s tendencies?",["By lowering all prices","By presenting limited editions or citing satisfied customers","By hiding the products"],1],["What does the writer call a powerful antidote?",["Awareness","Advertising","Confidence"],0],["What habit do researchers suggest?",["Decide as quickly as possible","Follow the majority","Pause and ask what the speaker stands to gain"],2]]},{"id":"c1-4","title":"Money in the Digital Age","ar":"المال في العصر الرقمي","text":"The disappearance of cash is no longer a distant prospect. In many countries, contactless payments and mobile wallets have become the default, and some shops have stopped accepting notes and coins altogether. Supporters argue that digital money is faster, more hygienic and easier to trace, which can reduce tax evasion and crime. Critics, however, point to serious drawbacks. Elderly people and those without bank accounts risk being excluded, and every transaction leaves a data trail that could be misused.\nAnother concern is resilience: when networks fail, a cashless society grinds to a halt. For these reasons, several governments have introduced laws requiring businesses to accept cash, acknowledging that convenience should not override inclusion.","words":[["prospect","","noun","احتمال / توقّع"],["contactless","","adj","بدون تلامس"],["default","","noun","الخيار الأساسي / الافتراضي"],["hygienic","","adj","صحّي / نظيف"],["evasion","","noun","تهرّب"],["drawback","drawbacks","noun","عيب / سلبية"],["exclude","excluded","verb","يستبعد"],["transaction","","noun","معاملة مالية"],["resilience","","noun","المرونة / القدرة على الصمود"],["inclusion","","noun","الشمول / عدم الإقصاء"]],"qs":[["What have become the default in many countries?",["Paper cheques","Contactless payments and mobile wallets","Gold coins"],1],["Who may be excluded from a cashless society?",["Elderly people and those without bank accounts","Young people with phones","Tourists only"],0],["What happens when networks fail in a cashless society?",["Everything works normally","Cash appears again","It grinds to a halt"],2],["What have several governments done?",["Banned mobile wallets","Introduced laws requiring businesses to accept cash","Stopped printing notes"],1]]},{"id":"c1-5","title":"How Memory Works","ar":"كيف تعمل الذاكرة","text":"Contrary to popular belief, memory is not a faithful recording of past events. Each time we recall an experience, the brain reconstructs it from fragments, and in doing so may unwittingly alter details. Experiments have demonstrated that even vivid recollections, such as those of dramatic news events, can be strikingly inaccurate, despite the confidence with which they are described.\nForgetting, though frustrating, is not simply a flaw. Neuroscientists suggest that discarding trivial information helps the brain to prioritise what matters, much as a well-organised library removes outdated books to make space for new ones. Moreover, emotional significance strengthens memories, which explains why we remember a childhood celebration more clearly than an ordinary Tuesday. Understanding these mechanisms can make us more humble about our own certainty.","words":[["faithful","","adj","أمين / مطابق"],["reconstruct","reconstructs","verb","يعيد بناء"],["fragment","fragments","noun","جزء / شظية"],["unwittingly","","adv","دون قصد"],["vivid","","adj","حيّ / واضح جدًا"],["recollection","recollections","noun","ذكرى / تذكّر"],["strikingly","","adv","بشكل لافت"],["trivial","","adj","تافه / غير مهمّ"],["prioritise","","verb","يعطي الأولوية"],["humble","","adj","متواضع"]],"qs":[["Is memory a faithful recording of past events?",["No, the brain reconstructs events from fragments","Yes, it is a perfect recording","Only for news events"],0],["What do experiments show about vivid recollections?",["They are always correct","They disappear quickly","They can be strikingly inaccurate"],2],["Why might forgetting be useful?",["It makes us more confident","It helps the brain prioritise what matters","It keeps memories exact"],1],["Why do we remember a celebration more clearly than an ordinary Tuesday?",["Emotional significance strengthens memories","Celebrations are always longer","We write them down"],0]]}]}];
+
+const PASS=70;
+const POS={noun:'اسم',verb:'فعل',adj:'صفة',adv:'ظرف'};
+const SIZES=[1.05,1.2,1.4,1.6,1.85];
+/* Five speeds. The slow ones also read one sentence at a time with a pause, and the last reads word by word,
+   so they stay slow on voices that ignore the speech-rate setting. */
+const SPEEDS=[
+  {n:'عادي',rate:0.8,gap:0,unit:'s'},
+  {n:'بطيء',rate:0.6,gap:350,unit:'s'},
+  {n:'أبطأ',rate:0.45,gap:700,unit:'s'},
+  {n:'بطيء جدًا',rate:0.3,gap:1000,unit:'s'},
+  {n:'كلمة بكلمة',rate:0.55,gap:650,unit:'w'}
+];
+const VOICES=[
+  {id:'us-f',n:'أمريكي · امرأة',lang:'en-US',acc:'us',g:'f'},
+  {id:'us-m',n:'أمريكي · رجل',lang:'en-US',acc:'us',g:'m'},
+  {id:'uk-f',n:'بريطاني · امرأة',lang:'en-GB',acc:'uk',g:'f'},
+  {id:'uk-m',n:'بريطاني · رجل',lang:'en-GB',acc:'uk',g:'m'}
+];
+const GROUPS={g1:'الأساسيات: الحروف والكلمات',g2:'العبارات والجمل',g3:'النصوص القصيرة',g4:'النصوص المتقدمة'};
+const LS='reading-ladder-v1';
+
+/* ---------- build lookups ---------- */
+const LEVELS=RAW;
+const WORDS={};
+LEVELS.forEach((L,i)=>{
+  L.n=i+1;L.drill=L.kind==='drill';
+  L.units=L.drill?L.sets:L.passages;
+  L.units.forEach(P=>{
+    P.level=L;
+    if(L.drill){
+      P.words=P.items.map(a=>({w:a[0],f:[],p:'',ar:a[1],g:'',e:a[2]||'',ltr:a[3]||'',lsay:a[4]||'',note:a[5]||'',L:L,P:P,key:L.id+'|'+a[0]}));
+    }else{
+      P.words=P.words.map(a=>({w:a[0],f:a[1]?a[1].split(','):[],p:a[2],ar:a[3],g:a[4]||'',e:'',ltr:'',lsay:'',note:'',L:L,P:P,key:L.id+'|'+a[0]}));
+      P.qs=P.qs.map(a=>({k:'c',instr:'اختر الإجابة الصحيحة بحسب النص',prompt:a[0],pl:'en',o:a[1],ol:'en',a:a[2],ptext:P.text,ptitle:P.title}));
+    }
+    P.words.forEach(w=>{WORDS[w.key]=w;});
+  });
+});
+const LV=id=>LEVELS.find(L=>L.id===id);
+const levelWords=L=>L.units.reduce((a,P)=>a.concat(P.words),[]);
+const qTotal=P=>P.level.drill?8:P.qs.length;
+
+/* ---------- helpers ---------- */
+const $app=document.getElementById('app');
+const $sheet=document.getElementById('sheet');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=a[i];a[i]=a[j];a[j]=t;}return a;};
+const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
+const svg=(d,extra)=>'<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"'+(extra||'')+'>'+d+'</svg>';
+const IC={
+  sp:svg('<path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/>'),
+  bm:svg('<path d="M6 3h12v18l-6-4-6 4z"/>'),
+  back:svg('<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>'),
+  ok:svg('<path d="m5 12 5 5 9-10"/>'),
+  no:svg('<path d="M6 6l12 12M18 6 6 18"/>'),
+  stop:svg('<rect x="6" y="6" width="12" height="12" rx="2"/>'),
+  trash:svg('<path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="M6 7l1 13h10l1-13"/>')
+};
+
+/* ---------- state + persistence ---------- */
+function blank(){return {saved:{},custom:{},done:{},tests:{},size:1,speed:0,voice:'us-f',t:0};}
+function norm(o){
+  const d=blank(); if(!o||typeof o!=='object') return d;
+  if(o.saved&&typeof o.saved==='object') d.saved=o.saved;
+  if(o.custom&&typeof o.custom==='object') d.custom=o.custom;
+  if(o.done&&typeof o.done==='object') d.done=o.done;
+  if(o.tests&&typeof o.tests==='object') d.tests=o.tests;
+  if(Number.isInteger(o.size)) d.size=clamp(o.size,0,SIZES.length-1);
+  if(Number.isInteger(o.speed)) d.speed=clamp(o.speed,0,SPEEDS.length-1);
+  if(VOICES.some(v=>v.id===o.voice)) d.voice=o.voice;
+  d.t=Number(o.t)||0;
+  return d;
+}
+function loadLocal(){try{const r=localStorage.getItem(LS);if(r) return norm(JSON.parse(r));}catch(e){}return blank();}
+function saveLocal(){try{localStorage.setItem(LS,JSON.stringify(S));}catch(e){}}
+let S=loadLocal();
+let ref=null,pushing=false,pending=false,timer=null;
+function persist(){S.t=Date.now();saveLocal();schedulePush();}
+function schedulePush(){if(!ref)return;clearTimeout(timer);timer=setTimeout(doPush,900);}
+async function doPush(){
+  if(!ref)return;
+  if(pushing){pending=true;return;}
+  pushing=true;
+  try{await ref.set({json:JSON.stringify(S),t:S.t});}catch(e){ref=null;}
+  pushing=false;
+  if(pending){pending=false;schedulePush();}
+}
+
+
+/* ---------- derived data ---------- */
+function customOf(L){return Array.isArray(S.custom[L.id])?S.custom[L.id]:[];}
+function savedWords(L){
+  const a=levelWords(L).filter(w=>S.saved[w.key]);
+  const c=customOf(L).map((x,i)=>({w:x.w,ar:x.ar,p:'',g:'',e:'',ltr:'',lsay:'',note:'',custom:true,idx:i,key:L.id+'|c|'+i,f:[],L:L}));
+  return a.concat(c);
+}
+function totalSaved(){return LEVELS.reduce((n,L)=>n+savedWords(L).length,0);}
+function testBest(L){const r=S.tests[L.id];return r&&typeof r.best==='number'?r.best:null;}
+const wc=P=>P.text.split(/\s+/).length;
+
+/* ---------- speech: voices, speeds, queues ---------- */
+const canSpeak=(function(){try{return 'speechSynthesis' in window&&'SpeechSynthesisUtterance' in window;}catch(e){return false;}})();
+const VF=/(samantha|\bava\b|allison|susan|victoria|zira|aria|jenny|kate|serena|stephanie|hazel|libby|sonia|karen|moira|tessa|fiona|martha|catherine|nicky|joanna|salli|kendra|kimberly|emma|amy|olivia|zoe|heera|veena)/i;
+const VM=/(\balex\b|\bfred\b|\btom\b|david|\bmark\b|\bguy\b|daniel|arthur|oliver|rishi|george|ryan|james|matthew|joey|justin|brian|russell|aaron|\beric\b|davis|nathan|thomas|gordon)/i;
+function accOf(v){const l=(v.lang||'').replace('_','-').toLowerCase();return l==='en-gb'?'uk':(l==='en-us'?'us':'');}
+function genOf(v){
+  const n=v.name||'';
+  if(/female|woman/i.test(n)) return 'f';
+  if(/\bmale\b|\bman\b/i.test(n)) return 'm';
+  if(VF.test(n)) return 'f';
+  if(VM.test(n)) return 'm';
+  return '';
+}
+function resolveVoice(id){
+  const cfg=VOICES.find(v=>v.id===id)||VOICES[0];
+  let vs=[];try{vs=speechSynthesis.getVoices()||[];}catch(e){}
+  const en=vs.filter(v=>/^en/i.test(v.lang||''));
+  const sc=v=>(/premium|enhanced|natural|neural/i.test(v.name||'')?2:0)+(v.localService?1:0);
+  const best=a=>a.slice().sort((x,y)=>sc(y)-sc(x))[0]||null;
+  const acc=en.filter(v=>accOf(v)===cfg.acc);
+  const exact=best(acc.filter(v=>genOf(v)===cfg.g));
+  if(exact) return {voice:exact,lang:cfg.lang,pitch:1,approx:false};
+  const unknown=best(acc.filter(v=>genOf(v)===''));
+  const other=best(acc);
+  const v=unknown||other;
+  if(v){
+    const opposite=genOf(v)!=='';
+    return {voice:v,lang:cfg.lang,pitch:opposite?(cfg.g==='m'?0.7:1.25):(cfg.g==='m'?0.78:1),approx:true};
+  }
+  return {voice:null,lang:cfg.lang,pitch:cfg.g==='m'&&en.length?0.78:1,approx:en.length>0};
+}
+let tok=0,playing=false;
+function curRate(){return SPEEDS[S.speed].rate;}
+function mkUtt(text,rate){
+  const r=resolveVoice(S.voice);
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=r.lang;if(r.voice&&!r.approx&&!forceDefault)u.voice=r.voice;
+  u.rate=rate;if(!forceDefault&&r.pitch!==1)u.pitch=r.pitch;
+  return u;
+}
+function halt(){
+  tok++;playing=false;
+  let busy=false;
+  try{busy=speechSynthesis.speaking||speechSynthesis.pending;if(busy)speechSynthesis.cancel();}catch(e){}
+  return busy;
+}
+function stopSpeak(){if(canSpeak){halt();setStatus('');}}
+function say(text,rate){
+  if(!canSpeak) return;
+  playUnits([{t:text}],rate||curRate());
+}
+/* Reading queue. Hardened against common speech-engine faults: utterances garbage-collected before they end
+   (keep), "end" events that never arrive (polling), a paused engine (wake), a selected voice that cannot play
+   (retry once with the browser default), and hard failures (stop and say so instead of skipping silently). */
+const POLL=(window.__RL_TEST&&window.__RL_POLL)||250;
+const HARD={'not-allowed':1,'synthesis-unavailable':1,'synthesis-failed':1,'language-unavailable':1,'voice-unavailable':1,'network':1,'audio-busy':1,'audio-hardware':1};
+const NOSTART='لم يبدأ الصوت بعد. تأكد أن الجهاز ليس في الوضع الصامت وأن مستوى الصوت مرتفع، ثم افتح «فحص الصوت» أدناه.';
+const keep=[];
+let astat='',diagTxt='',forceDefault=false;
+function setStatus(t){astat=t;const el=document.getElementById('astat');if(el)el.textContent=t;}
+function wake(){try{speechSynthesis.resume();}catch(e){}}
+/* All utterances are handed to the browser's own queue at once, synchronously inside the tap
+   (exactly like the first working version). No chaining through "end" events. */
+function playUnits(units,rate,retried){
+  if(!canSpeak||!units.length) return;
+  halt();const t=tok;playing=true;setStatus('');
+  const N=units.length;let done=0,started=false,failed=false;
+  keep.length=0;
+  const onFail=(er)=>{
+    if(t!==tok||failed)return;
+    if(!forceDefault){forceDefault=true;try{speechSynthesis.cancel();}catch(e){}tok++;setTimeout(()=>playUnits(units,rate,true),80);return;}
+    failed=true;tok++;playing=false;
+    setStatus('تعذّر تشغيل الصوت ('+er+'). افتح «فحص الصوت» أدناه، وجرّب Safari أو Chrome خارج التطبيق المضمَّن.');
+  };
+  try{
+    units.forEach((un,idx)=>{
+      const u=mkUtt(un.t,rate);keep.push(u);
+      u.onstart=()=>{if(t!==tok)return;started=true;setStatus(N>1?'جارٍ القراءة: '+(idx+1)+' من '+N:'');};
+      u.onend=()=>{if(t!==tok)return;done++;if(done>=N){playing=false;setStatus('');}};
+      u.onerror=(ev)=>{const er=(ev&&ev.error)||'';if(er==='interrupted'||er==='canceled')return;if(HARD[er])onFail(er);else{done++;if(done>=N){playing=false;setStatus('');}}};
+      speechSynthesis.speak(u);
+    });
+  }catch(e){onFail('exception');return;}
+  setTimeout(()=>{if(t===tok&&!started){let b=false;try{b=speechSynthesis.speaking;}catch(e){}if(!b)setStatus(NOSTART);}},2500);
+}
+function diagInfo(){
+  const L=[];
+  let vs=[];try{vs=speechSynthesis.getVoices()||[];}catch(e){}
+  const en=vs.filter(v=>/^en/i.test(v.lang||''));
+  L.push('speechSynthesis: '+(canSpeak?'yes':'no'));
+  L.push('voices: '+vs.length+' (English: '+en.length+')');
+  if(en.length)L.push(en.slice(0,8).map(v=>'  '+v.name+' ['+v.lang+']').join('\n'));
+  const r=resolveVoice(S.voice);
+  L.push('selected: '+S.voice+' -> '+(r.voice?r.voice.name+' ['+r.voice.lang+']':'(browser default)')+(forceDefault?' [default forced]':''));
+  L.push('browser: '+(navigator.userAgent||'').slice(0,120));
+  return L.join('\n');
+}
+function setDiag(t){diagTxt=t;const el=document.getElementById('diag');if(el)el.textContent=t;}
+function diagBeep(){
+  try{
+    const AC=window.AudioContext||window.webkitAudioContext;
+    const c=new AC();if(c.resume)c.resume();
+    const o=c.createOscillator(),g=c.createGain();
+    o.frequency.value=523;g.gain.value=0.25;o.connect(g);g.connect(c.destination);o.start();
+    setTimeout(()=>{try{o.stop();if(c.close)c.close();}catch(e){}},600);
+    setDiag(diagInfo()+'\n\nbeep: played (if you did not hear it, the phone is silent or its volume is low)');
+  }catch(e){setDiag(diagInfo()+'\n\nbeep: failed ('+e+')');}
+}
+function diagSpeak(){
+  if(!canSpeak) return;
+  const ev=[],t0=Date.now(),log=n=>ev.push(n+' @'+(Date.now()-t0)+'ms');
+  try{
+    halt();wake();
+    const u=mkUtt('Hello. This is a sound test.',0.9);
+    keep.length=0;keep.push(u);
+    u.onstart=()=>log('start');u.onend=()=>log('end');u.onerror=e=>log('error:'+(e&&e.error));
+    speechSynthesis.speak(u);log('speak() called');
+  }catch(e){log('exception '+e);}
+  setDiag(diagInfo()+'\n\nspeech test running...');
+  setTimeout(()=>{setDiag(diagInfo()+'\n\nspeech test: '+ev.join(', ')+(ev.some(x=>x.indexOf('start')===0)?'':'\n=> the browser never started speaking'));},3500);
+}
+function passageUnits(text,sp){
+  const flat=text.replace(/\s*\n\s*/g,' ').trim();
+  if(sp.unit==='w'){
+    const out=[];
+    flat.split(/\s+/).forEach(x=>{
+      const t=x.replace(/[,.!?;:“”"()]/g,'');
+      if(!t) return;
+      const end=/[.!?]["”')]*$/.test(x),mid=/[,;:]$/.test(x);
+      out.push({t:t,gap:sp.gap+(end?500:(mid?200:0))});
+    });
+    return out;
+  }
+  return (flat.match(/[^.!?]+[.!?”"')]*\s*/g)||[flat]).map(s=>({t:s.trim(),gap:sp.gap})).filter(u=>u.t);
+}
+function itemUnits(items,sp){
+  const out=[];
+  items.forEach(w=>{
+    if(w.lsay) out.push({t:w.lsay,gap:350});
+    const ws=w.w.split(' ');
+    if(sp.unit==='w'&&ws.length>1){
+      ws.forEach((x,i)=>out.push({t:x.replace(/[,.!?;:]/g,''),gap:i===ws.length-1?sp.gap+600:sp.gap}));
+    }else out.push({t:w.w,gap:Math.max(sp.gap,600)});
+  });
+  return out;
+}
+function startListen(){
+  if(V.name!=='reader') return;
+  const L=LV(V.l),P=L.units[V.i],sp=SPEEDS[S.speed];
+  playUnits(L.drill?itemUnits(P.words,sp):passageUnits(P.text,sp),sp.rate);
+}
+function speakWord(w,t){
+  if(w&&w.lsay) playUnits([{t:w.lsay,gap:300},{t:w.w,gap:0}],curRate());
+  else say(t,curRate());
+}
+try{if(canSpeak) speechSynthesis.onvoiceschanged=function(){if(V.name==='reader') render(true);};}catch(e){}
+
+/* ---------- navigation ---------- */
+let V={name:'home'};
+const stack=[];
+function go(v){stopSpeak();stack.push(V);V=v;render();toTop();}
+function back(){stopSpeak();V=stack.pop()||{name:'home'};render();toTop();}
+function toTop(){try{window.scrollTo(0,0);}catch(e){}}
+
+/* ---------- rendering ---------- */
+function render(keep){
+  let y=0;try{y=window.scrollY||0;}catch(e){}
+  if(V.name!=='reader') closeSheet();
+  const fn={game:vGame,home:vHome,level:vLevel,reader:vReader,quiz:vQuiz,cards:vCards}[V.name];
+  $app.innerHTML=fn();
+  if(keep){try{window.scrollTo(0,y);}catch(e){}}
+  if(V.name==='quiz'&&!V.quiz.done){
+    const Q=V.quiz,q=Q.qs[Q.i];
+    Q.said=Q.said||{};
+    if(q&&q.k==='l'&&q.say&&Q.picks[Q.i]===undefined&&!Q.said[Q.i]){Q.said[Q.i]=1;say(q.say,curRate());}
+  }
+}
+function topBar(title,sub,cls){
+  return '<div class="top">'+(V.name==='home'?'':'<button class="ibtn" data-a="back" aria-label="رجوع">'+IC.back+'</button>')+
+    '<div class="ttl">'+title+(sub?'<span class="sub">'+sub+'</span>':'')+'</div>'+(cls||'')+'</div>';
+}
+function ladderSVG(){
+  const n=LEVELS.length,bw=8,gap=1.5,w=n*bw+(n-1)*gap+4;
+  const bars=LEVELS.map((L,i)=>{
+    const h=8+i*(50/(n-1)),x=2+(n-1-i)*(bw+gap);
+    return '<rect x="'+x+'" y="'+(62-h)+'" width="'+bw+'" height="'+h+'" rx="2" style="fill:var(--l'+L.cls.slice(2)+')"/>';
+  }).join('');
+  return '<svg class="ladder" viewBox="0 0 '+w+' 64" aria-hidden="true" focusable="false">'+bars+'</svg>';
+}
+
+function vHome(){
+  let read=0,all=0;LEVELS.forEach(L=>L.units.forEach(P=>{all++;if(S.done[P.id])read++;}));
+  const passed=LEVELS.filter(L=>(testBest(L)||0)>=PASS).length;
+  const next=LEVELS.find(L=>(testBest(L)||0)<PASS);
+  let cards='',lastG='';
+  LEVELS.forEach(L=>{
+    if(L.grp!==lastG){lastG=L.grp;cards+='<h2 class="sec">'+GROUPS[L.grp]+'</h2>';}
+    const d=L.units.filter(P=>S.done[P.id]).length;
+    const b=testBest(L);
+    cards+='<button class="lcard '+L.cls+'" data-a="level" data-id="'+L.id+'">'+
+      '<span class="badge">'+esc(L.cefr)+'</span>'+
+      '<span><span class="ltitle">المستوى '+L.n+' · '+esc(L.name)+(next&&next.id===L.id?'<span class="pill">التالي</span>':'')+'</span>'+
+      '<span class="ldesc">'+esc(L.desc)+'</span>'+
+      '<span class="meter" aria-hidden="true"><i style="width:'+Math.round(d/L.units.length*100)+'%"></i></span>'+
+      '<span class="lmeta"><span>'+(L.drill?'المجموعات':'النصوص')+' '+d+'/'+L.units.length+'</span><span>كلمات محفوظة '+savedWords(L).length+'</span><span>'+(b===null?'لم تختبر بعد':'الاختبار '+b+'%')+'</span></span></span></button>';
+  });
+  cards=dailyHTML()+cards;
+  return '<header class="hero">'+ladderSVG()+'<div><h1>سلّم القراءة</h1><p class="lead">ابدأ من الحروف وأصواتها، ثم الكلمات، ثم العبارات والجمل، ثم النصوص. كل مستوى فيه كلمات تحفظها واختبارات تقيس تقدّمك.</p></div></header>'+
+    '<div class="stats"><div class="stat"><b>'+totalSaved()+'</b><span>كلمات محفوظة</span></div><div class="stat"><b>'+read+'/'+all+'</b><span>تدريبات أنهيتها</span></div><div class="stat"><b>'+passed+'/'+LEVELS.length+'</b><span>مستويات اجتزتها</span></div></div>'+
+    cards+
+    '<p class="foot">المستويات مرتبة من الأسهل إلى الأصعب، والنصوص من المستوى 7 فما فوق مرتبطة بسلّم الإطار الأوروبي المرجعي للغات (CEFR). للنجاح في اختبار المستوى تحتاج إلى '+PASS+'%.</p>';
+}
+
+function wordRow(w,L,extra,big){
+  const on=!!S.saved[w.key];
+  return '<div class="wrow">'+(w.ltr?'<span class="iltr" dir="ltr">'+esc(w.ltr)+'</span>':'')+(w.e?'<span class="wemo" aria-hidden="true">'+w.e+'</span>':'')+
+    '<div class="wmain"><span class="wen en" dir="ltr" lang="en"'+(big?' style="font-size:'+SIZES[S.size]+'rem"':'')+'>'+esc(w.w)+'</span>'+(w.p?'<span class="wpos">'+POS[w.p]+'</span>':'')+(w.note?'<span class="wpos">'+esc(w.note)+'</span>':'')+'<span class="war">'+esc(w.ar)+'</span></div>'+
+    '<button class="ibtn" data-a="speak" data-t="'+esc(w.w)+'" data-k="'+esc(w.key)+'" aria-label="نطق"'+(canSpeak?'':' hidden')+'>'+IC.sp+'</button>'+
+    (extra||'<button class="ibtn sv '+(on?'on':'')+'" data-a="save" data-k="'+esc(w.key)+'" aria-pressed="'+on+'" aria-label="'+(on?'إزالة من المحفوظات':'حفظ الكلمة')+'">'+IC.bm+'</button>')+'</div>';
+}
+
+function vLevel(){
+  const L=LV(V.id);const tab=V.tab||'read';
+  let h='<div class="'+L.cls+'">'+topBar('المستوى '+L.n+' · '+esc(L.name),esc(L.desc),'<span class="chip">'+esc(L.cefr)+'</span>');
+  const T=[['read',L.drill?'التدريب':'القراءة'],['words','الكلمات'],['test','الاختبار'],['games','الألعاب']];
+  h+='<div class="tabs" role="tablist">'+T.map(t=>'<button class="tab" role="tab" data-a="tab" data-t="'+t[0]+'" aria-selected="'+(tab===t[0])+'">'+t[1]+'</button>').join('')+'</div>';
+  if(tab==='read'){
+    h+=L.units.map((P,i)=>{
+      const dn=S.done[P.id];
+      const meta=L.drill?(P.words.length+' '+L.itemPl):(wc(P)+' كلمة');
+      return '<button class="pcard" data-a="read" data-l="'+L.id+'" data-i="'+i+'"><span class="pnum">'+(i+1)+'</span><span><span class="pt en" dir="ltr" lang="en">'+esc(P.title)+'</span><span class="pa">'+esc(P.ar)+' · '+meta+'</span></span><span class="pst '+(dn?'ok':'')+'">'+(dn?'أفضل نتيجة '+dn.best+'/'+qTotal(P):'ابدأ')+'</span></button>';
+    }).join('')+'<p class="note">'+(L.drill?'المجموعات مرتبة من الأسهل إلى الأصعب.':'النصوص مرتبة من الأسهل إلى الأصعب داخل المستوى.')+'</p>';
+  }else if(tab==='words'){
+    const sub=V.sub||'all';const mine=savedWords(L);
+    h+='<div class="seg"><button class="tab" data-a="sub" data-s="all" aria-selected="'+(sub==='all')+'">كلمات المستوى ('+levelWords(L).length+')</button><button class="tab" data-a="sub" data-s="mine" aria-selected="'+(sub==='mine')+'">كلماتي المحفوظة ('+mine.length+')</button></div>';
+    if(sub==='all'){
+      L.units.forEach(P=>{
+        h+='<h3 class="grp"><span class="en" dir="ltr" lang="en">'+esc(P.title)+'</span>'+(L.drill?' · '+esc(P.ar):'')+'</h3>'+P.words.map(w=>wordRow(w,L)).join('');
+      });
+    }else{
+      h+='<div class="btns two"><button class="btn" data-a="cards"'+(mine.length?'':' disabled')+'>بطاقات المراجعة</button><button class="btn primary" data-a="qsaved"'+(mine.length>=3?'':' disabled')+'>اختبر كلماتي</button></div>';
+      if(mine.length<3) h+='<p class="note">يلزم 3 كلمات محفوظة على الأقل لاختبار كلماتي.</p>';
+      if(!mine.length){
+        h+='<div class="empty">لا توجد كلمات محفوظة في هذا المستوى بعد. اضغط على أيقونة الحفظ بجانب أي كلمة'+(L.drill?'':'، أو على أي كلمة ملوّنة داخل النص')+'، أو أضف كلمتك الخاصة بالأسفل.</div>';
+      }else{
+        h+=mine.map(w=>w.custom?
+          wordRow(w,L,'<button class="ibtn" data-a="delcustom" data-i="'+w.idx+'" aria-label="حذف الكلمة">'+IC.trash+'</button>'):
+          wordRow(w,L)).join('');
+      }
+      h+='<h3 class="grp">أضف كلمة من عندك</h3><div class="addf"><input type="text" id="cw-en" dir="ltr" lang="en" class="en" placeholder="الكلمة بالإنجليزية" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="40"><input type="text" id="cw-ar" placeholder="معناها بالعربية" autocomplete="off" maxlength="60"><button class="btn" data-a="addword">إضافة إلى كلماتي</button><p class="msg" id="cw-msg" role="status"></p></div>';
+    }
+  }else if(tab==='games'){
+    h+=gamesHTML(L);
+  }else{
+    const b=testBest(L);const rec=S.tests[L.id]||{};
+    const desc=L.drill?'10 أسئلة متنوعة من مجموعات هذا المستوى ('+(L.id==='s0'?'استماع وحروف ومعانٍ':(L.id==='w1'?'استماع ومعانٍ':'استماع ومعانٍ وترتيب كلمات'))+').':'10 أسئلة: 5 عن معاني كلمات المستوى و5 عن فهم نصوصه.';
+    h+='<div class="rcard"><p class="qinstr">اختبار المستوى</p><p style="margin:0 0 10px">'+desc+' تحتاج إلى '+PASS+'% لاجتياز المستوى.</p>'+
+      (b===null?'<span class="rtag bad" style="background:var(--surface2);color:var(--muted)">لم تجرّب الاختبار بعد</span>':'<div class="score">'+b+'%</div><span class="rtag '+(b>=PASS?'good':'bad')+'">'+(b>=PASS?'اجتزت هذا المستوى':'أعلى نتيجة لك دون حد النجاح')+'</span><p class="note">عدد المحاولات: '+(rec.tries||1)+'</p>')+'</div>'+
+      '<div class="btns"><button class="btn primary" data-a="qtest">'+(b===null?'ابدأ الاختبار':'أعد الاختبار')+'</button></div>'+
+      '<p class="note">في كل '+(L.drill?'مجموعة':'نص')+' تدريب خاص به، وفي صفحة «كلماتي المحفوظة» اختبار لكلماتك أنت.</p>';
+  }
+  return h+'</div>';
+}
+
+function passageHTML(L,P){
+  const map=new Map();
+  P.words.forEach(x=>{[x.w].concat(x.f).forEach(f=>map.set(f.toLowerCase(),x));});
+  return P.text.split('\n').map(par=>{
+    let out='',last=0;
+    par.replace(/[A-Za-z]+/g,(m,i)=>{
+      out+=esc(par.slice(last,i));
+      const x=map.get(m.toLowerCase());
+      out+=x?'<button class="kw'+(S.saved[x.key]?' on':'')+'" data-a="word" data-k="'+esc(x.key)+'" data-s="'+esc(m)+'">'+esc(m)+'</button>':esc(m);
+      last=i+m.length;return m;
+    });
+    out+=esc(par.slice(last));
+    return '<p>'+out+'</p>';
+  }).join('');
+}
+
+function audioPanel(){
+  if(!canSpeak) return '';
+  const r=resolveVoice(S.voice),cfg=VOICES.find(v=>v.id===S.voice)||VOICES[0];
+  return '<div class="audio"><div class="tools" role="group" aria-label="سرعة القراءة"><span class="lbl">السرعة</span>'+
+    SPEEDS.map((s,i)=>'<button class="tbtn" data-a="speed" data-i="'+i+'" aria-pressed="'+(S.speed===i)+'">'+s.n+'</button>').join('')+'</div>'+
+    '<div class="tools" role="group" aria-label="الصوت"><span class="lbl">الصوت</span>'+
+    VOICES.map(v=>'<button class="tbtn" data-a="voice" data-id="'+v.id+'" aria-pressed="'+(S.voice===v.id)+'">'+v.n+'</button>').join('')+'</div>'+
+    '<p class="note" id="astat" role="status">'+esc(astat)+'</p>'+'<details class="diag"><summary>فحص الصوت</summary><div class="tools"><button class="tbtn" data-a="diagbeep">نغمة اختبار</button><button class="tbtn" data-a="diagspeak">اختبار النطق</button></div><p class="note">إن لم تسمع شيئًا: ألغِ الوضع الصامت (المفتاح الجانبي في الآيفون) وارفع الصوت، وافتح الملف في Safari أو Chrome مباشرة.</p><pre id="diag">'+esc(diagTxt)+'</pre></details>'+
+    (r.approx?'<p class="note">لم يجد جهازك صوت '+(cfg.g==='m'?'رجل':'امرأة')+' بلكنة '+(cfg.acc==='uk'?'بريطانية':'أمريكية')+' مؤكَّدًا، فيُقرِّب التطبيق الصوت بتغيير النبرة.</p>':'')+'</div>';
+}
+function readerTools(){
+  return '<div class="tools"><button class="tbtn" data-a="font" data-v="-1" aria-label="تصغير الخط">A−</button><button class="tbtn" data-a="font" data-v="1" aria-label="تكبير الخط">A+</button>'+
+    (canSpeak?'<button class="tbtn" data-a="listen">'+IC.sp+' استمع</button><button class="tbtn" data-a="stop" aria-label="إيقاف الصوت">'+IC.stop+'</button>':'')+'</div>';
+}
+function vReader(){
+  const L=LV(V.l),P=L.units[V.i];const dn=S.done[P.id];
+  const head=topBar('<span class="en" dir="ltr" lang="en">'+esc(P.title)+'</span>',esc(P.ar)+' · المستوى '+L.n,'<span class="chip">'+esc(L.cefr)+'</span>');
+  if(L.drill){
+    return '<div class="'+L.cls+'">'+head+readerTools()+audioPanel()+
+      '<p class="hint">اضغط على أيقونة الصوت لسماع النطق، وعلى أيقونة الحفظ لإضافة الكلمة إلى كلماتي.</p>'+
+      P.words.map(w=>wordRow(w,L,null,true)).join('')+
+      '<div class="btns"><button class="btn primary" data-a="qset" data-l="'+L.id+'" data-i="'+V.i+'">تدرّب على هذه المجموعة (8 أسئلة)</button></div>'+
+      (dn?'<p class="note">أفضل نتيجة سابقة: '+dn.best+'/'+qTotal(P)+'</p>':'')+'</div>';
+  }
+  return '<div class="'+L.cls+'">'+head+readerTools()+audioPanel()+
+    '<article class="passage en" dir="ltr" lang="en" style="font-size:'+SIZES[S.size]+'rem">'+passageHTML(L,P)+'</article>'+
+    '<p class="hint">اضغط على أي كلمة ملوّنة لترى معناها وتحفظها في كلماتي.</p>'+
+    '<h3 class="grp">كلمات هذا النص</h3>'+P.words.map(w=>wordRow(w,L)).join('')+
+    '<div class="btns"><button class="btn primary" data-a="qpassage" data-l="'+L.id+'" data-i="'+V.i+'">اختبر فهمك ('+P.qs.length+' أسئلة)</button></div>'+
+    (dn?'<p class="note">أفضل نتيجة سابقة: '+dn.best+'/'+P.qs.length+'</p>':'')+'</div>';
+}
+
+/* ---------- word sheet ---------- */
+let sheetKey=null;
+function openSheet(k,surface){
+  const w=WORDS[k];if(!w)return;
+  sheetKey=k;
+  $sheet.className='sheet '+w.L.cls;
+  const on=!!S.saved[k];
+  const show=surface&&surface.toLowerCase()!==w.w?' <span class="sh-pos">('+esc(surface)+')</span>':'';
+  $sheet.innerHTML='<div class="sheet-in"><div class="sh-top"><span class="chip">'+esc(w.L.cefr)+'</span><button class="ibtn" data-a="closesheet" aria-label="إغلاق">'+IC.no+'</button></div>'+
+    '<div class="sh-word en" dir="ltr" lang="en"><span>'+esc(w.w)+show+'</span><button class="ibtn" data-a="speak" data-t="'+esc(w.w)+'" data-k="'+esc(k)+'" aria-label="نطق الكلمة"'+(canSpeak?'':' hidden')+'>'+IC.sp+'</button></div>'+
+    '<div class="sh-pos">'+(POS[w.p]||'')+'</div><div class="sh-ar">'+esc(w.ar)+'</div>'+
+    '<button class="btn '+(on?'':'primary')+'" data-a="save" data-k="'+esc(k)+'">'+(on?'محفوظة — اضغط للإزالة':'احفظ الكلمة')+'</button></div>';
+  $sheet.hidden=false;
+}
+function closeSheet(){sheetKey=null;$sheet.hidden=true;}
+
+/* ---------- question builders ---------- */
+function vocabQ(L,w,dir){
+  const pool=levelWords(L);
+  const seen={};seen[w.ar]=1;
+  const d=[];
+  shuffle(pool).forEach(x=>{
+    if(d.length>=3||x.w===w.w||seen[x.ar]||(w.g&&x.g===w.g))return;
+    seen[x.ar]=1;d.push(x);
+  });
+  const d2=dir||(Math.random()<0.5?'a':'b');
+  if(d2==='a'){
+    const o=shuffle([w.ar].concat(d.map(x=>x.ar)));
+    return {k:'v',instr:'ما معنى هذه الكلمة؟',e:w.e||'',prompt:w.w,pl:'en',o:o,ol:'ar',a:o.indexOf(w.ar),note:w.w+' = '+w.ar};
+  }
+  const o=shuffle([w.w].concat(d.map(x=>x.w)));
+  return {k:'v',instr:'اختر الكلمة الإنجليزية المناسبة',e:w.e||'',prompt:w.ar,pl:'ar',o:o,ol:'en',a:o.indexOf(w.w),note:w.w+' = '+w.ar};
+}
+function labelPool(L,w){
+  const seen={},out=[];
+  levelWords(L).forEach(x=>{if(x.ltr&&x.P.mode===w.P.mode&&x.ltr!==w.ltr&&!seen[x.ltr]){seen[x.ltr]=1;out.push(x.ltr);}});
+  return out;
+}
+function dQ(L,w,type){
+  const pool=levelWords(L);
+  if(type==='ltrlisten'){
+    const o=shuffle([w.ltr].concat(shuffle(labelPool(L,w)).slice(0,3)));
+    return {k:'l',instr:'استمع ثم اختر الحرف',prompt:'',say:w.lsay,o:o,ol:'en',a:o.indexOf(w.ltr),note:w.ltr+' = '+w.lsay};
+  }
+  if(type==='first'){
+    const o=shuffle([w.ltr].concat(shuffle(labelPool(L,w)).slice(0,3)));
+    return {k:'c',instr:w.P.mode==='in'?'ما الصوت الموجود في هذه الكلمة؟':'بأي حرف تبدأ هذه الكلمة؟',e:w.e,prompt:w.w,pl:'en',o:o,ol:'en',a:o.indexOf(w.ltr),note:w.w+' = '+w.ar};
+  }
+  if(type==='listen'){
+    const seen={};seen[w.w]=1;const d=[];
+    shuffle(pool).forEach(x=>{if(d.length>=3||seen[x.w])return;seen[x.w]=1;d.push(x.w);});
+    const o=shuffle([w.w].concat(d));
+    return {k:'l',instr:'استمع ثم اختر ما سمعته',prompt:'',say:w.w,o:o,ol:'en',a:o.indexOf(w.w),note:w.w+' = '+w.ar};
+  }
+  if(type==='order'){
+    const words=w.w.split(' ');
+    let idx=shuffle(words.map((x,i)=>i)),tries=0;
+    while(idx.every((v,i)=>v===i)&&tries++<12) idx=shuffle(idx);
+    return {k:'o',instr:'رتّب الكلمات لتكوّن الجملة',e:w.e,prompt:w.ar,pl:'ar',words:idx.map(i=>words[i]),answer:w.w,say:w.w,note:w.w+' = '+w.ar};
+  }
+  return vocabQ(L,w,type==='meanr'?'b':'a');
+}
+function typesFor(L){
+  let t;
+  if(L.id==='s0') t=['ltrlisten','first','mean','listen','meanr'];
+  else if(L.id==='w1') t=['listen','mean','meanr'];
+  else t=['order','listen','mean','meanr','order'];
+  return canSpeak?t:t.filter(x=>x!=='listen'&&x!=='ltrlisten');
+}
+function feasible(w,t){
+  if(t==='order') return w.w.split(' ').length>=2;
+  if(t==='ltrlisten') return !!w.lsay;
+  if(t==='first') return !!w.ltr&&!w.note;
+  return true;
+}
+function drillQs(L,items,n){
+  const pool=shuffle(items),ts=typesFor(L),out=[],used={};
+  let ti=0;
+  for(let k=0;out.length<n&&k<n*6;k++){
+    const w=pool[k%pool.length],t=ts[ti%ts.length];
+    if(!feasible(w,t)){ti++;continue;}
+    if(used[w.key]&&pool.length>=n) continue;
+    used[w.key]=1;ti++;
+    out.push(dQ(L,w,t));
+  }
+  let j=0;
+  while(out.length<n){out.push(vocabQ(L,pool[j%pool.length]));j++;}
+  return out;
+}
+
+/* ---------- quizzes ---------- */
+function mkPassageQuiz(L,P){
+  const build=()=>({kind:'passage',title:P.title,lid:L.id,pid:P.id,qs:P.qs,i:0,picks:[],score:0,done:false,rebuild:build});
+  return build();
+}
+function mkSetQuiz(L,P){
+  const build=()=>({kind:'passage',title:P.title,lid:L.id,pid:P.id,qs:drillQs(L,P.words,8),i:0,picks:[],score:0,done:false,rebuild:build});
+  return build();
+}
+function mkTestQuiz(L){
+  const build=()=>{
+    let qs;
+    if(L.drill) qs=drillQs(L,levelWords(L),10);
+    else{
+      const vq=shuffle(levelWords(L)).slice(0,5).map(w=>vocabQ(L,w));
+      const cq=shuffle(L.units.reduce((a,P)=>a.concat(P.qs),[])).slice(0,5);
+      qs=shuffle(vq.concat(cq));
+    }
+    return {kind:'test',title:'اختبار المستوى '+L.n,lid:L.id,qs:qs,i:0,picks:[],score:0,done:false,rebuild:build};
+  };
+  return build();
+}
+function mkSavedQuiz(L){
+  const build=()=>{
+    const pool=shuffle(savedWords(L)).slice(0,10);
+    return {kind:'saved',title:'اختبار كلماتي',lid:L.id,qs:pool.map(w=>vocabQ(L,w)),i:0,picks:[],score:0,done:false,rebuild:build};
+  };
+  return build();
+}
+function finish(Q){
+  const n=Q.qs.length;
+  reward(Q.score);
+  if(Q.kind==='passage'){
+    const cur=S.done[Q.pid];
+    S.done[Q.pid]={best:Math.max(Q.score,cur?cur.best:0)};
+  }else if(Q.kind==='test'){
+    const pct=Math.round(Q.score/n*100);const cur=S.tests[Q.lid];
+    S.tests[Q.lid]={best:Math.max(pct,cur&&typeof cur.best==='number'?cur.best:0),tries:((cur&&cur.tries)||0)+1};
+  }
+  persist();
+}
+const isOk=(Q,i)=>{const q=Q.qs[i];return q.k==='o'?Q.picks[i]===1:Q.picks[i]===q.a;};
+const LETTERS_EN=['A','B','C','D'],LETTERS_AR=['أ','ب','ج','د'];
+
+function optsBody(q,picked,answered){
+  const prompt=q.prompt===''?'':(q.pl==='ar'?'<p class="qprompt" dir="rtl" lang="ar">'+esc(q.prompt)+'</p>':'<p class="qprompt en" dir="ltr" lang="en">'+esc(q.prompt)+'</p>');
+  const emo=q.e?'<div class="qemoji" aria-hidden="true">'+q.e+'</div>':'';
+  const play=(q.k==='l'&&q.say&&canSpeak)?'<div class="qplay"><button class="btn" data-a="qspeak">'+IC.sp+' استمع</button></div>':'';
+  const txt=q.k==='c'&&q.ptext?'<details class="txt"><summary>إظهار النص: '+esc(q.ptitle)+'</summary><p class="en" dir="ltr" lang="en">'+esc(q.ptext.replace(/\n/g,' '))+'</p></details>':'';
+  const opts=q.o.map((t,j)=>{
+    let c='opt',res='';
+    if(answered){
+      if(j===q.a){c+=' good';res='<span class="res">'+IC.ok+'</span>';}
+      else if(j===picked){c+=' bad';res='<span class="res">'+IC.no+'</span>';}
+      else c+=' dim';
+    }
+    const ar=q.ol==='ar';
+    return '<button class="'+c+'" data-a="pick" data-j="'+j+'" dir="'+(ar?'rtl':'ltr')+'"><span class="ch">'+(ar?LETTERS_AR[j]:LETTERS_EN[j])+'</span><span class="tx '+(ar?'':'en')+'" lang="'+(ar?'ar':'en')+'">'+esc(t)+'</span>'+res+'</button>';
+  }).join('');
+  return emo+prompt+play+txt+'<div class="opts">'+opts+'</div>';
+}
+function ordState(Q){Q.ord=Q.ord||{};return Q.ord[Q.i]||(Q.ord[Q.i]={sel:[]});}
+function orderBody(Q,q,answered){
+  const st=ordState(Q);
+  const emo=q.e?'<div class="qemoji" aria-hidden="true">'+q.e+'</div>':'';
+  const prompt='<p class="qprompt" dir="rtl" lang="ar">'+esc(q.prompt)+'</p>';
+  const sel=st.sel.map((j,p)=>'<button class="cw sel" data-a="ordrm" data-p="'+p+'"'+(answered?' disabled':'')+'>'+esc(q.words[j])+'</button>').join('');
+  const pool=q.words.map((x,j)=>st.sel.indexOf(j)>=0?'':'<button class="cw" data-a="ordadd" data-j="'+j+'"'+(answered?' disabled':'')+'>'+esc(x)+'</button>').join('');
+  const cls=answered?(Q.picks[Q.i]===1?' good':' bad'):'';
+  return emo+prompt+'<div class="ordsel en'+cls+'" dir="ltr" lang="en">'+(sel||'<span class="ordph">اضغط على الكلمات بالترتيب الصحيح</span>')+'</div>'+
+    '<div class="ordpool en" dir="ltr" lang="en">'+pool+'</div>'+
+    (answered?'':'<div class="btns two"><button class="btn" data-a="ordreset"'+(st.sel.length?'':' disabled')+'>مسح</button><button class="btn primary" data-a="ordcheck"'+(st.sel.length===q.words.length?'':' disabled')+'>تحقق</button></div>');
+}
+function vQuiz(){
+  const Q=V.quiz,L=LV(Q.lid);
+  if(Q.done) return vResult(Q,L);
+  const q=Q.qs[Q.i],picked=Q.picks[Q.i],answered=picked!==undefined&&picked!==null;
+  const body=q.k==='o'?orderBody(Q,q,answered):optsBody(q,picked,answered);
+  let fb='';
+  if(answered){
+    const ok=isOk(Q,Q.i);
+    const right=q.k==='o'?q.answer:q.o[q.a];
+    fb='<p class="fb '+(ok?'good':'bad')+'" role="status">'+(ok?'إجابة صحيحة':'الإجابة الصحيحة: <span dir="auto">'+esc(right)+'</span>')+'</p>'+(q.note?'<p class="note" dir="ltr" style="text-align:start">'+esc(q.note)+'</p>':'');
+  }
+  const last=Q.i===Q.qs.length-1;
+  return '<div class="'+L.cls+'">'+topBar(esc(Q.title),esc(L.cefr)+' · المستوى '+L.n)+
+    '<div class="qhead"><span>سؤال '+(Q.i+1)+' من '+Q.qs.length+'</span><span>الصحيح حتى الآن: '+Q.score+'</span></div>'+
+    '<span class="meter" aria-hidden="true"><i style="width:'+Math.round((Q.i+(answered?1:0))/Q.qs.length*100)+'%"></i></span>'+
+    '<div class="qcard"><p class="qinstr">'+esc(q.instr)+'</p>'+body+fb+'</div>'+
+    (answered?'<div class="btns"><button class="btn primary" data-a="next">'+(last?'عرض النتيجة':'السؤال التالي')+'</button></div>':'')+'</div>';
+}
+function vResult(Q,L){
+  const n=Q.qs.length,pct=Math.round(Q.score/n*100);
+  let tag='';
+  if(Q.kind==='test'){
+    tag=pct>=PASS?'<span class="rtag good">أحسنت! اجتزت المستوى '+L.n+(L.n<LEVELS.length?'، ويمكنك الانتقال إلى المستوى التالي.':'، وأتممت السلّم كله.')+'</span>':'<span class="rtag bad">اقتربت. راجع التدريبات والكلمات ثم أعد المحاولة.</span>';
+  }else{
+    tag='<span class="rtag '+(pct>=70?'good':'bad')+'">'+(pct>=70?'نتيجة جيدة':'أعد التدرّب ثم حاول مرة أخرى')+'</span>';
+  }
+  const miss=[];
+  Q.qs.forEach((q,i)=>{if(!isOk(Q,i))miss.push(q);});
+  const mh=miss.length?'<h3 class="grp">راجع أخطاءك</h3>'+miss.map(q=>'<div class="miss"><b dir="auto">'+esc(q.prompt||q.note||q.say||'')+'</b><span dir="auto">الصحيح: '+esc(q.k==='o'?q.answer:q.o[q.a])+'</span></div>').join(''):'';
+  return '<div class="'+L.cls+'">'+topBar(esc(Q.title),esc(L.cefr)+' · المستوى '+L.n)+
+    '<div class="rcard"><div class="score">'+Q.score+'/'+n+'</div><div>'+pct+'%</div>'+tag+'</div>'+mh+
+    '<div class="btns two"><button class="btn" data-a="retry">أعد المحاولة</button><button class="btn primary" data-a="back">تم</button></div></div>';
+}
+
+/* ---------- flashcards ---------- */
+function vCards(){
+  const C=V.c,L=LV(V.lid);
+  let body;
+  if(!C.queue.length){
+    body='<div class="rcard"><div class="score">'+C.total+'/'+C.total+'</div><p>أنهيت مراجعة كل الكلمات.</p></div><div class="btns two"><button class="btn" data-a="cards">راجع مرة أخرى</button><button class="btn primary" data-a="back">تم</button></div>';
+  }else{
+    const w=C.queue[0];
+    const emo=w.e?'<span class="emo" aria-hidden="true">'+w.e+'</span>':'';
+    body='<div class="qhead"><span>المتبقي: '+C.queue.length+'</span><span>عرفتها: '+C.known+'</span></div>'+
+      '<button class="flash" data-a="flip" aria-label="اقلب البطاقة">'+emo+(C.flip?'<span class="big" lang="ar">'+esc(w.ar)+'</span><span class="tip en" dir="ltr" lang="en">'+esc(w.w)+'</span>':'<span class="big en" dir="ltr" lang="en">'+esc(w.w)+'</span><span class="tip">اضغط لرؤية المعنى</span>')+'</button>'+
+      '<div class="btns two"><button class="btn" data-a="speak" data-t="'+esc(w.w)+'" data-k="'+esc(w.key)+'"'+(canSpeak?'':' hidden')+'>'+IC.sp+' نطق</button></div>'+
+      (C.flip?'<div class="btns two"><button class="btn" data-a="again">أحتاج مراجعة</button><button class="btn primary" data-a="known">أعرفها</button></div>':'');
+  }
+  return '<div class="'+L.cls+'">'+topBar('بطاقات المراجعة',esc(L.cefr)+' · المستوى '+L.n)+body+'</div>';
+}
+
+/* ---------- actions ---------- */
+function toggleSave(k){
+  if(S.saved[k])delete S.saved[k];else S.saved[k]=1;
+  persist();
+  if(sheetKey)openSheet(sheetKey);
+  render(true);
+}
+function addWord(){
+  const L=LV(V.id);
+  const en=document.getElementById('cw-en'),ar=document.getElementById('cw-ar'),msg=document.getElementById('cw-msg');
+  const w=(en.value||'').trim(),m=(ar.value||'').trim();
+  const say2=t=>{msg.textContent=t;};
+  if(!/^[A-Za-z][A-Za-z' -]{0,39}$/.test(w)){say2('اكتب الكلمة بحروف إنجليزية فقط.');return;}
+  if(!m){say2('اكتب معنى الكلمة بالعربية.');return;}
+  const lw=w.toLowerCase();
+  if(levelWords(L).some(x=>[x.w].concat(x.f).some(f=>f.toLowerCase()===lw))){say2('هذه الكلمة ضمن كلمات المستوى. احفظها من قائمة «كلمات المستوى».');return;}
+  const list=customOf(L).slice();
+  if(list.some(x=>x.w.toLowerCase()===lw)){say2('أضفت هذه الكلمة من قبل.');return;}
+  list.push({w:w,ar:m});S.custom[L.id]=list;persist();render(true);
+}
+function pick(j){
+  const Q=V.quiz;if(!Q||Q.picks[Q.i]!==undefined&&Q.picks[Q.i]!==null)return;
+  Q.picks[Q.i]=j;if(j===Q.qs[Q.i].a)Q.score++;render(true);
+}
+function nextQ(){
+  const Q=V.quiz;if(!Q||Q.picks[Q.i]===undefined)return;
+  if(Q.i<Q.qs.length-1)Q.i++;else{Q.done=true;finish(Q);}
+  render();toTop();
+}
+function ordCheck(){
+  const Q=V.quiz,q=Q.qs[Q.i],st=ordState(Q);
+  if(Q.picks[Q.i]!==undefined||st.sel.length!==q.words.length)return;
+  const ok=st.sel.map(j=>q.words[j]).join(' ')===q.answer;
+  Q.picks[Q.i]=ok?1:0;if(ok)Q.score++;
+  render(true);say(q.answer,curRate());
+}
+function act(a,d){
+  d=d||{};
+  if(/^(gmatch|gspell|ml|mr|gsay|gcheck|gnext|cert)$/.test(a)){extraAct(a,d);return;}
+  switch(a){
+    case 'back':back();break;
+    case 'level':go({name:'level',id:d.id,tab:'read',sub:'all'});break;
+    case 'tab':V.tab=d.t;render();break;
+    case 'sub':V.sub=d.s;render();break;
+    case 'read':go({name:'reader',l:d.l,i:Number(d.i)});break;
+    case 'font':S.size=clamp(S.size+Number(d.v),0,SIZES.length-1);persist();render(true);break;
+    case 'listen':startListen();break;
+    case 'stop':stopSpeak();break;
+    case 'diagbeep':diagBeep();break;
+    case 'diagspeak':diagSpeak();break;
+    case 'speed':{
+      S.speed=clamp(Number(d.i),0,SPEEDS.length-1);persist();
+      const was=playing;render(true);
+      if(was)startListen();
+      break;
+    }
+    case 'voice':{
+      if(!VOICES.some(v=>v.id===d.id))break;
+      S.voice=d.id;forceDefault=false;persist();render(true);
+      say('Hello! This is how I sound.',curRate());
+      break;
+    }
+    case 'speak':speakWord(WORDS[d.k],d.t);break;
+    case 'qspeak':{const q=V.quiz&&V.quiz.qs[V.quiz.i];if(q&&q.say)say(q.say,curRate());break;}
+    case 'word':openSheet(d.k,d.s);break;
+    case 'closesheet':closeSheet();break;
+    case 'save':toggleSave(d.k);break;
+    case 'qpassage':{const L=LV(d.l);go({name:'quiz',lid:L.id,quiz:mkPassageQuiz(L,L.units[Number(d.i)])});break;}
+    case 'qset':{const L=LV(d.l);go({name:'quiz',lid:L.id,quiz:mkSetQuiz(L,L.units[Number(d.i)])});break;}
+    case 'qtest':{const L=LV(V.id);go({name:'quiz',lid:L.id,quiz:mkTestQuiz(L)});break;}
+    case 'qsaved':{const L=LV(V.id);if(savedWords(L).length>=3)go({name:'quiz',lid:L.id,quiz:mkSavedQuiz(L)});break;}
+    case 'pick':pick(Number(d.j));break;
+    case 'next':nextQ();break;
+    case 'ordadd':{const Q=V.quiz;if(Q.picks[Q.i]!==undefined)break;const st=ordState(Q);const j=Number(d.j);if(st.sel.indexOf(j)<0)st.sel.push(j);render(true);break;}
+    case 'ordrm':{const Q=V.quiz;if(Q.picks[Q.i]!==undefined)break;ordState(Q).sel.splice(Number(d.p),1);render(true);break;}
+    case 'ordreset':{const Q=V.quiz;if(Q.picks[Q.i]!==undefined)break;ordState(Q).sel=[];render(true);break;}
+    case 'ordcheck':ordCheck();break;
+    case 'retry':V.quiz=V.quiz.rebuild();render();toTop();break;
+    case 'cards':{
+      const L=LV(V.name==='cards'?V.lid:V.id);const q=shuffle(savedWords(L));
+      if(!q.length)break;
+      const v={name:'cards',lid:L.id,c:{queue:q,total:q.length,known:0,flip:false}};
+      if(V.name==='cards'){V=v;render();toTop();}else go(v);
+      break;
+    }
+    case 'flip':V.c.flip=!V.c.flip;render(true);break;
+    case 'known':V.c.queue.shift();V.c.known++;V.c.flip=false;render();break;
+    case 'again':V.c.queue.push(V.c.queue.shift());V.c.flip=false;render();break;
+    case 'addword':addWord();break;
+    case 'delcustom':{const L=LV(V.id);const list=customOf(L).slice();list.splice(Number(d.i),1);S.custom[L.id]=list;persist();render(true);break;}
+  }
+}
+
+document.addEventListener('click',function(e){
+  const t=e.target;if(!t||!t.closest)return;
+  const el=t.closest('[data-a]');
+  if(el&&!el.disabled){act(el.dataset.a,el.dataset);return;}
+  if(sheetKey&&!t.closest('#sheet'))closeSheet();
+});
+
+/* ---------- extras: streak, games, certificate ---------- */
+const XK='reading-ladder-x1';
+let X={d:'',n:0,streak:0,last:'',pts:0,name:''};
+try{X=Object.assign(X,JSON.parse(localStorage.getItem(XK)||'{}'));}catch(e){}
+const xsave=()=>{try{localStorage.setItem(XK,JSON.stringify(X));}catch(e){}};
+const day=o=>{const d=new Date();d.setDate(d.getDate()+(o||0));return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();};
+function reward(p){
+  if(X.d!==day()){X.d=day();X.n=0;}
+  X.n++;X.pts+=p;
+  if(X.last!==day()){X.streak=X.last===day(-1)?X.streak+1:1;X.last=day();}
+  xsave();
+}
+function dailyHTML(){
+  const n=X.d===day()?X.n:0,st=(X.last===day()||X.last===day(-1))?X.streak:0;
+  return '<div class="rcard xday"><p class="qinstr">هدف اليوم: '+Math.min(n,3)+' من 3'+(n>=3?' · أحسنت!':'')+'</p><span class="meter"><i style="width:'+Math.min(100,n/3*100)+'%"></i></span><p class="note">🔥 أيام متتالية: '+st+' · ⭐ نقاطك: '+X.pts+'</p></div>';
+}
+const uniq=(a,f)=>{const s=new Set();return a.filter(x=>{const k=f(x);if(!k||s.has(k))return false;s.add(k);return true;});};
+const simple=L=>uniq(uniq(levelWords(L),w=>w.w.toLowerCase()),w=>w.ar);
+function newMatch(L){
+  const p=shuffle(simple(L)).slice(0,6);
+  return {type:'match',lid:L.id,left:shuffle(p),right:shuffle(p),done:{},sel:null,wrong:0,msg:''};
+}
+function newSpell(L){
+  const q=shuffle(simple(L).filter(w=>/^[A-Za-z][A-Za-z ']{1,13}$/.test(w.w))).slice(0,8);
+  return {type:'spell',lid:L.id,q:q,i:0,score:0,ans:null};
+}
+function vGame(){
+  const G=V.g,L=LV(G.lid);
+  let h='<div class="'+L.cls+'">'+topBar(G.type==='match'?'طابق الكلمة ومعناها':'اسمع واكتب','المستوى '+L.n);
+  if(G.type==='match'){
+    const n=Object.keys(G.done).length;
+    if(n===G.left.length) return h+'<div class="rcard"><div class="score">🎉</div><p>أنهيت اللعبة، وعدد الأخطاء: '+G.wrong+'</p></div><div class="btns two"><button class="btn" data-a="gmatch" data-l="'+L.id+'">جولة جديدة</button><button class="btn primary" data-a="back">تم</button></div></div>';
+    const cell=(w,side)=>'<button class="xcell'+(G.sel===w.key&&side==='l'?' sel':'')+'" data-a="m'+side+'" data-k="'+esc(w.key)+'"'+(G.done[w.key]?' disabled':'')+'>'+(side==='l'?'<span class="en" dir="ltr">'+esc(w.w)+'</span>':esc(w.ar))+'</button>';
+    h+='<p class="note">اضغط كلمة إنجليزية ثم معناها. '+G.msg+'</p><div class="xpairs"><div>'+G.right.map(w=>cell(w,'r')).join('')+'</div><div>'+G.left.map(w=>cell(w,'l')).join('')+'</div></div>';
+  }else{
+    if(!G.q.length) return h+'<div class="empty">لا توجد كلمات مناسبة للإملاء في هذا المستوى.</div></div>';
+    if(G.i>=G.q.length) return h+'<div class="rcard"><div class="score">'+G.score+'/'+G.q.length+'</div></div><div class="btns two"><button class="btn" data-a="gspell" data-l="'+L.id+'">جولة جديدة</button><button class="btn primary" data-a="back">تم</button></div></div>';
+    const w=G.q[G.i];
+    h+='<div class="rcard"><p class="qinstr">'+(G.i+1)+' من '+G.q.length+' · المعنى: '+esc(w.ar)+'</p>'+
+      (canSpeak?'<div class="btns"><button class="btn" data-a="gsay">'+IC.sp+' اسمع الكلمة</button></div>':'<p class="note">الصوت غير متاح هنا. تبدأ بحرف <b dir="ltr">'+esc(w.w[0])+'</b></p>')+
+      '<input id="xin" class="en xin" dir="ltr" lang="en" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false"'+(G.ans===null?'':' value="'+esc(G.ans)+'" disabled')+'>';
+    if(G.ans===null) h+='<div class="btns"><button class="btn primary" data-a="gcheck">تحقّق</button></div>';
+    else{const ok=G.ans.trim().toLowerCase()===w.w.toLowerCase();
+      h+='<span class="rtag '+(ok?'good':'bad')+'">'+(ok?'صحيح':'الصحيح: <b dir="ltr">'+esc(w.w)+'</b>')+'</span><div class="btns"><button class="btn primary" data-a="gnext">التالي</button></div>';}
+    h+='</div>';
+  }
+  return h+'</div>';
+}
+function gamesHTML(L){
+  const passed=(testBest(L)||0)>=PASS;
+  return '<div class="rcard"><p class="qinstr">ألعاب المستوى</p><div class="btns two"><button class="btn primary" data-a="gmatch" data-l="'+L.id+'">طابق الكلمة</button><button class="btn" data-a="gspell" data-l="'+L.id+'">اسمع واكتب</button></div></div>'+
+    '<div class="rcard"><p class="qinstr">شهادة التفوق</p>'+(passed?'<input id="xname" class="xin" maxlength="40" placeholder="اسم الطالب" value="'+esc(X.name)+'"><div class="btns"><button class="btn primary" data-a="cert" data-l="'+L.id+'">اصنع الشهادة</button></div><div id="xcert"></div>':'<p class="note">تظهر بعد اجتياز اختبار المستوى بنسبة '+PASS+'%.</p>')+'</div>';
+}
+function makeCert(L){
+  const name=(document.getElementById('xname').value||'').trim();
+  if(!name){document.getElementById('xname').focus();return;}
+  X.name=name;xsave();
+  const c=document.createElement('canvas');c.width=1200;c.height=850;const g=c.getContext('2d');
+  g.fillStyle='#fff';g.fillRect(0,0,1200,850);g.strokeStyle='#2457C5';g.lineWidth=16;g.strokeRect(30,30,1140,790);g.lineWidth=3;g.strokeRect(55,55,1090,740);
+  g.textAlign='center';g.direction='rtl';
+  const t=(s,y,sz,col)=>{g.fillStyle=col||'#142033';g.font='bold '+sz+'px sans-serif';g.fillText(s,600,y,1040);};
+  t('شهادة تفوق',190,84,'#2457C5');t('تُمنح للطالب',300,40,'#566579');t(name,410,72);
+  t('لاجتيازه المستوى '+L.n+': '+L.name,520,42);t('بنسبة '+testBest(L)+'%',595,42,'#17804F');t('أ. محمد يونس · سلّم القراءة',730,34,'#566579');
+  document.getElementById('xcert').innerHTML='<img alt="شهادة تفوق" style="width:100%;margin-top:12px" src="'+c.toDataURL('image/png')+'"><p class="note">اضغط مطولاً على الصورة لحفظها أو إرسالها.</p>';
+}
+function extraAct(a,d){
+  const G=V.g;
+  if(a==='gmatch'||a==='gspell'){const L=LV(d.l),v={name:'game',g:a==='gmatch'?newMatch(L):newSpell(L)};if(V.name==='game'){V=v;render();}else go(v);if(a==='gspell'&&v.g.q[0])say(v.g.q[0].w,curRate());}
+  else if(a==='ml'){G.sel=d.k;G.msg='';render(true);say(WORDS[d.k].w,curRate());}
+  else if(a==='mr'){if(!G.sel)return;if(WORDS[G.sel].ar===WORDS[d.k].ar){G.done[d.k]=1;G.msg='✓ صحيح';if(Object.keys(G.done).length===G.left.length)reward(10);}else{G.wrong++;G.msg='✗ حاول مرة أخرى';}G.sel=null;render(true);}
+  else if(a==='gsay')say(G.q[G.i].w,curRate());
+  else if(a==='gcheck'){const v=document.getElementById('xin').value;if(!v.trim())return;G.ans=v;if(v.trim().toLowerCase()===G.q[G.i].w.toLowerCase())G.score++;render(true);}
+  else if(a==='gnext'){G.i++;G.ans=null;if(G.i>=G.q.length)reward(G.score*2);render();if(G.i<G.q.length)say(G.q[G.i].w,curRate());}
+  else if(a==='cert')makeCert(LV(d.l));
+}
+
+render();
+
+
+if(window.__RL_TEST)window.__RL_TEST_API={act:act,get V(){return V;},S:function(){return S;},LEVELS:LEVELS,render:render,drillQs:drillQs,mkTestQuiz:mkTestQuiz,mkSavedQuiz:mkSavedQuiz,passageHTML:passageHTML,WORDS:WORDS,savedWords:savedWords,resolveVoice:resolveVoice,passageUnits:passageUnits,itemUnits:itemUnits,SPEEDS:SPEEDS,VOICES:VOICES,isOk:isOk};
+})();
+</script>
+<script>
+(function(){
+var b=document.createElement('button');b.textContent='📤 مشاركة التطبيق';
+b.style.cssText='display:block;margin:0 auto 32px;padding:12px 28px;border:0;border-radius:12px;background:#2457C5;color:#fff;font:700 18px sans-serif';
+b.onclick=function(){var u=location.href.split('#')[0];
+ function show(){window.prompt('انسخ الرابط وأرسله',u);}
+ if(navigator.share)navigator.share({title:'سلّم القراءة',url:u}).catch(function(e){if(e.name!=='AbortError')show();});
+ else if(navigator.clipboard)navigator.clipboard.writeText(u).then(function(){b.textContent='✓ تم نسخ الرابط';},show);
+ else show();};
+document.body.appendChild(b);
+})();
+</script>
+</body></html>
